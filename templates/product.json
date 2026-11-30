@@ -20,7 +20,7 @@
         "nights_per_unit": 30,
         "unit_label": "bottle",
         "sticky_atc": true,
-        "sticky_label": "Add to cart",
+        "sticky_label": "Choose bundle",
         "sticky_media": false,
         "acc_icon": "plain",
         "acc_title": "#161B30",
@@ -232,8 +232,8 @@
         "tier3",
         "tier6",
         "buy",
-        "award",
         "stock",
+        "award",
         "review",
         "highlights",
         "acc_desc",
@@ -363,7 +363,7 @@
       ]
     },
     "ingredients": {
-      "type": "yn-ingredients",
+      "type": "yn-ingredients", "disabled": true,
       "settings": {
         "heading": "8 premium ingredients.",
         "accent": "One nightly ritual.",
@@ -468,7 +468,7 @@
         "b8"
       ]
     },
-    "comparison": {
+    "ingredients_sci": {"type": "yn-sci-ingredients", "settings": {"heading": "8 premium ingredients.", "accent": "One nightly ritual.", "text": "<p>From lingzhi and jujube seed to L-theanine and ashwagandha: eight natural ingredients in one herbal sleep aid.</p>", "button_label": "", "button_link": "", "bg": "#FFFFFF", "pt": 36, "pb": 36, "pt_m": 22, "pb_m": 22}, "blocks": {"b1": {"type": "ingredient", "settings": {"fallback": "yn-ingt-lingzhi.webp", "name": "Imperial Lingzhi™", "text": "A premium lingzhi reishi mushroom, harvested naturally in the Wuyi Mountains and rich in antioxidants.", "pill": "Rest & repair", "dose": "400 mg"}}, "b2": {"type": "ingredient", "settings": {"fallback": "yn-ingt-jujube.webp", "name": "Jujube Seed", "text": "A time-honoured herb for sleep that helps you relax into sleep more easily.", "pill": "Sleep deeper", "dose": "90 mg"}}, "b3": {"type": "ingredient", "settings": {"fallback": "yn-ingt-poria.webp", "name": "Fu Ling", "text": "Also called poria. Works with Imperial Lingzhi™ to support calm, restorative rest.", "pill": "Calm & de-stress", "dose": "60 mg"}}, "b4": {"type": "ingredient", "settings": {"fallback": "yn-ingt-ashwagandha.webp", "name": "Ashwagandha", "text": "An adaptogenic root that helps quiet a busy mind, so you can let go of the day.", "pill": "Adaptogenic herb", "dose": "70 mg"}}, "b5": {"type": "ingredient", "settings": {"fallback": "yn-ingt-lily.webp", "name": "Lily Bulb", "text": "A time-honoured herb for sleep, traditionally used to nourish and rejuvenate.", "pill": "Nourish & rejuvenate", "dose": "50 mg"}}, "b6": {"type": "ingredient", "settings": {"fallback": "yn-ingt-silktree.webp", "name": "Silk Tree Bark", "text": "A time-honoured herb for sleep that helps you relax and unwind at night.", "pill": "Relax & unwind", "dose": "50 mg"}}, "b7": {"type": "ingredient", "settings": {"fallback": "yn-ingt-theanine.webp", "name": "L-Theanine", "text": "An amino acid from green tea that helps quiet a busy mind before bed.", "pill": "Amino acid", "dose": "60 mg"}}, "b8": {"type": "ingredient", "settings": {"fallback": "yn-ingt-probiotics.webp", "name": "Biome Probiotics™", "text": "Probiotics that support your skin from within, so you wake up refreshed.", "pill": "Gut-skin rebalance", "dose": "10 bn CFU"}}}, "block_order": ["b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8"]}, "comparison": {
       "type": "yn-comparison",
       "settings": {
         "heading": "Not just another",
@@ -828,7 +828,7 @@
       "settings": {
         "heading": "Frequently asked",
         "accent": "questions.",
-        "text": "<p>Can’t find your answer? <a href=\"/pages/contact\">Contact us</a>.</p>",
+        "text": "",
         "anchor": "faq",
         "schema_markup": true,
         "bg": "white",
@@ -910,6 +910,7 @@
     "timeline",
     "results",
     "ingredients",
+    "ingredients_sci",
     "comparison",
     "loved",
     "reels",
