@@ -21,7 +21,7 @@
         "heading": "The science of",
         "accent": "beauty sleep.",
         "text": "<p>Eight natural ingredients in one herbal sleep aid, each with a clear role, working together through the night so you rest deeper and wake up glowing.</p>",
-        "fallback": "yn-sci-hero-desk.webp",
+        "fallback": "yn-sci-hero-desk.webp", "image": "shopify://shop_images/sci-hero-desk.webp",
         "fallback_m": "yn-sci-hero-mob.webp", "height_m": 520,
         "alt": ""
       }
@@ -107,7 +107,7 @@
         "b1": {
           "type": "step",
           "settings": {
-            "fallback": "yn-lingzhi-mountain.webp",
+            "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain.webp",
             "alt": "Lingzhi growing in the Wuyi Mountains",
             "number": "01",
             "title": "Grown where it thrives",
@@ -117,7 +117,7 @@
         "b2": {
           "type": "step",
           "settings": {
-            "fallback": "yn-lab-lingzhi.webp",
+            "fallback": "yn-lab-lingzhi.webp", "image": "shopify://shop_images/lab-lingzhi.webp",
             "alt": "A scientist testing lingzhi in the lab",
             "number": "02",
             "title": "Checked in the lab",
@@ -127,7 +127,7 @@
         "b3": {
           "type": "step",
           "settings": {
-            "fallback": "yn-life-unwind.webp",
+            "fallback": "yn-life-unwind.webp", "image": "shopify://shop_images/life-unwind.webp",
             "alt": "A woman unwinding with herbal tea in the evening",
             "number": "03",
             "title": "Part of your evening",
@@ -264,7 +264,7 @@
         "b1": {
           "type": "card",
           "settings": {
-            "fallback": "yn-lingzhi-mountain.webp",
+            "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain.webp",
             "alt": "Imperial Lingzhi: Wuyi Mountains, China",
             "eyebrow": "Ganoderma lingzhi · Reishi",
             "title": "Imperial Lingzhi™",
@@ -290,7 +290,7 @@
         "b3": {
           "type": "card",
           "settings": {
-            "fallback": "yn-org-poria.webp",
+            "fallback": "yn-org-poria.webp", "image": "shopify://shop_images/org-poria.webp",
             "alt": "Fu Ling: Roots of mountain pine trees",
             "eyebrow": "Poria cocos · Poria",
             "title": "Fu Ling",
@@ -329,7 +329,7 @@
         "b6": {
           "type": "card",
           "settings": {
-            "fallback": "yn-org-silktree.webp",
+            "fallback": "yn-org-silktree.webp", "image": "shopify://shop_images/org-silktree.webp",
             "alt": "Silk Tree Bark: The flowering silk tree",
             "eyebrow": "Albizia julibrissin · He Huan Pi",
             "title": "Silk Tree Bark",
@@ -342,7 +342,7 @@
         "b7": {
           "type": "card",
           "settings": {
-            "fallback": "yn-org-tea.webp",
+            "fallback": "yn-org-tea.webp", "image": "shopify://shop_images/org-tea.webp",
             "alt": "L-Theanine: Green tea terraces",
             "eyebrow": "Amino acid from tea leaves",
             "title": "L-Theanine",
