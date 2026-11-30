@@ -22,7 +22,7 @@
         "accent": "beauty sleep.",
         "text": "<p>Eight natural ingredients in one herbal sleep aid, each with a clear role, working together through the night so you rest deeper and wake up glowing.</p>",
         "fallback": "yn-sci-hero-desk.webp", "image": "shopify://shop_images/sci-hero-desk.webp",
-        "fallback_m": "yn-sci-hero-mob.webp", "height_m": 520,
+        "fallback_m": "yn-sci-hero-mob.webp", "image_m": "shopify://shop_images/sci-hero-mob.webp", "height_m": 520,
         "alt": ""
       }
     },
@@ -355,7 +355,7 @@
         "b8": {
           "type": "card",
           "settings": {
-            "fallback": "yn-org-probiotics.webp",
+            "fallback": "yn-org-probiotics.webp", "image": "shopify://shop_images/org-probiotics.webp",
             "alt": "Biome Probiotics: Cultured for gut-skin balance",
             "eyebrow": "Friendly bacteria",
             "title": "Biome Probiotics™",
