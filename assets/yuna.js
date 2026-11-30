@@ -511,7 +511,7 @@
         new IntersectionObserver(function (es) { past = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; upd(); }).observe(atc);
         var ft = doc.querySelector('.yn-ftr') || doc.querySelector('footer');
         if (ft) new IntersectionObserver(function (es) { footVis = es[0].isIntersecting; upd(); }).observe(ft);
-        on(stickyBtn, 'click', function () { if (form.requestSubmit) form.requestSubmit(); else atc.click(); });
+        on(stickyBtn, 'click', function () { var tg = $('.yn-bundles', sec) || atc; window.scrollTo({ top: tg.getBoundingClientRect().top + window.pageYOffset - 90, behavior: reduce ? 'auto' : 'smooth' }); });
       }
 
       /* gallery */
