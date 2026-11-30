@@ -58,6 +58,67 @@
       assign next_goal = block.settings.goal_3_amount | times: goal_multiplier
     endif
   endif
+
+  comment
+    YUNA: space the checkpoints evenly along the bar and fill it segment by segment, so with 2 goals the first sits in the middle
+  endcomment
+  assign yn_amts = ''
+  if block.settings.enable_goal_1
+    assign yn_amts = yn_amts | append: block.settings.goal_1_amount | append: ','
+  endif
+  if block.settings.enable_goal_2
+    assign yn_amts = yn_amts | append: block.settings.goal_2_amount | append: ','
+  endif
+  if block.settings.enable_goal_3
+    assign yn_amts = yn_amts | append: block.settings.goal_3_amount | append: ','
+  endif
+  assign yn_list = yn_amts | split: ','
+  assign yn_step = 100.0 | divided_by: yn_list.size
+  assign yn_ref = goal_max_reference | times: 1.0 | divided_by: goal_multiplier
+  assign yn_prev = 0.0
+  assign bar_progress = 100.0
+  assign yn_done = false
+  for yn_a in yn_list
+    assign yn_av = yn_a | times: 1.0
+    if yn_done == false and yn_ref < yn_av
+      assign yn_seg = yn_av | minus: yn_prev
+      assign yn_part = yn_ref | minus: yn_prev | divided_by: yn_seg | times: yn_step
+      assign bar_progress = forloop.index0 | times: yn_step | plus: yn_part
+      assign yn_done = true
+    endif
+    assign yn_prev = yn_av
+  endfor
+  assign all_goals_reached = false
+  if bar_progress >= 100.0
+    assign all_goals_reached = true
+    assign bar_progress = 100
+  endif
+  assign yn_i = 0
+  assign next_goal_text = nil
+  if block.settings.enable_goal_1
+    assign yn_i = yn_i | plus: 1
+    assign goal_1_position = yn_i | times: yn_step
+    if goal_1_position > bar_progress and next_goal_text == nil
+      assign next_goal_text = block.settings.goal_1_text
+      assign next_goal = block.settings.goal_1_amount | times: goal_multiplier
+    endif
+  endif
+  if block.settings.enable_goal_2
+    assign yn_i = yn_i | plus: 1
+    assign goal_2_position = yn_i | times: yn_step
+    if goal_2_position > bar_progress and next_goal_text == nil
+      assign next_goal_text = block.settings.goal_2_text
+      assign next_goal = block.settings.goal_2_amount | times: goal_multiplier
+    endif
+  endif
+  if block.settings.enable_goal_3
+    assign yn_i = yn_i | plus: 1
+    assign goal_3_position = yn_i | times: yn_step
+    if goal_3_position > bar_progress and next_goal_text == nil
+      assign next_goal_text = block.settings.goal_3_text
+      assign next_goal = block.settings.goal_3_amount | times: goal_multiplier
+    endif
+  endif
 %}
 
 {% capture goal_difference_html %}
