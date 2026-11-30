@@ -22,7 +22,7 @@
         "accent": "beauty sleep.",
         "text": "<p>Eight natural ingredients in one herbal sleep aid, each with a clear role, working together through the night so you rest deeper and wake up glowing.</p>",
         "fallback": "yn-sci-hero-desk.webp",
-        "fallback_m": "yn-sci-hero-mob.webp",
+        "fallback_m": "yn-sci-hero-mob.webp", "height_m": 520,
         "alt": ""
       }
     },
@@ -258,7 +258,7 @@
         "pt": 36,
         "pb": 72,
         "pt_m": 22,
-        "pb_m": 42
+        "pb_m": 42, "columns_m": "2"
       },
       "blocks": {
         "b1": {
