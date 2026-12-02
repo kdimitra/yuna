@@ -21,8 +21,8 @@
         "heading": "The science of",
         "accent": "beauty sleep.",
         "text": "<p>Eight natural ingredients in one herbal sleep aid, each with a clear role, working together through the night so you rest deeper and wake up glowing.</p>",
-        "fallback": "yn-sci-hero-desk.webp", "image": "shopify://shop_images/sci-hero-desk_69447f4d-36e4-42f9-a96f-ce4bca366dbc.webp",
-        "fallback_m": "yn-sci-hero-mob.webp", "image_m": "shopify://shop_images/sci-hero-mob_e6f3fb39-6695-41e8-829c-f1785fddffa2.webp", "height_m": 520,
+        "fallback": "yn-sci-hero-desk.webp", "image": "shopify://shop_images/sci-hero-desk-v2.webp",
+        "fallback_m": "yn-sci-hero-mob.webp", "image_m": "shopify://shop_images/sci-hero-mob-v2.webp", "height_m": 520,
         "alt": ""
       }
     },
@@ -107,7 +107,7 @@
         "b1": {
           "type": "step",
           "settings": {
-            "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain_23f69d8b-5774-4898-b584-05c4cd707c59.webp",
+            "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain-v2.webp",
             "alt": "Lingzhi growing in the Wuyi Mountains",
             "number": "01",
             "title": "Grown where it thrives",
@@ -264,7 +264,7 @@
         "b1": {
           "type": "card",
           "settings": {
-            "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain_23f69d8b-5774-4898-b584-05c4cd707c59.webp",
+            "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain-v2.webp",
             "alt": "Imperial Lingzhi: Wuyi Mountains, China",
             "eyebrow": "Ganoderma lingzhi · Reishi",
             "title": "Imperial Lingzhi™",
