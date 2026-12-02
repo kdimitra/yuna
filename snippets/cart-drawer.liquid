@@ -1183,6 +1183,7 @@
                                       {%- if block.settings.display_savings_badge -%}
                                         {%- liquid
                                           assign show_savings = false
+                                          assign yn_lcp = compare_price
                                           assign compare_price = 0
                                           assign actual_price = item.final_price
 
@@ -1460,7 +1461,7 @@
                                             {{ block.settings.free_badge_text }}
                                           </span>
                                         </div>
-                                      {%- elsif display_compare -%}
+                                      {%- elsif display_compare -%}{%- if yn_lcp -%}{%- assign compare_price = yn_lcp -%}{%- endif -%}
                                         {% liquid
                                           assign item_saving = compare_price | minus: item.final_line_price
                                           assign total_compare_price = total_compare_price | plus: compare_price
@@ -2546,7 +2547,7 @@
                 {% render 'block-button', block: block %}
               {% endif %}
             {% when 'custom_html' %}
-              {% if block.settings.position == 'body' %}
+              {% if block.settings.position == 'body' and block.settings.html_content contains 'yn-upgrade' %}{%- assign yq = 0 -%}{%- assign yv = 0 -%}{%- assign yimg = nil -%}{%- for it in cart.items -%}{%- if it.product.handle == 'daily-beauty-sleep' -%}{%- assign yq = yq | plus: it.quantity -%}{%- assign yv = it.variant.id -%}{%- assign yimg = it.image -%}{%- endif -%}{%- endfor -%}{%- if yq > 0 and yq < 3 -%}<div class="yn-cu" {{ block.shopify_attributes }}><p class="yn-cu__k">Upgrade &amp; save 26%</p><div class="yn-cu__row">{%- if yimg -%}<img class="yn-cu__img" src="{{ yimg | image_url: width: 120 }}" alt="" width="48" height="48" loading="lazy">{%- endif -%}<div class="yn-cu__tx"><b>3 Bottles · 90-night supply</b><span>Only S$95/bottle, delivered free</span></div><button type="button" class="yn-cu__btn" onclick="var i=document.querySelector('cart-drawer input.quantity__input[data-quantity-variant-id=&quot;{{ yv }}&quot;]');if(i){this.disabled=true;this.textContent='Upgrading…';i.value=3;i.dispatchEvent(new Event('change',{bubbles:true}))}else{location.href='/cart'}">Upgrade · S$285</button></div></div>{%- endif -%}{% elsif block.settings.position == 'body' %}
                 <div class="custom-html-block custom-html-block--body"
                      style="--margin-top: {{ block.settings.margin_top | default: 16 }}px;
                             --margin-bottom: {{ block.settings.margin_bottom | default: 16 }}px;
