@@ -168,7 +168,7 @@
           }
         },
         "highlights": {
-          "type": "highlights",
+          "type": "highlights", "disabled": true,
           "settings": {
             "lines": "Melatonin-free\n400 mg Imperial Lingzhi™ per serving\nFree delivery on every order"
           }
