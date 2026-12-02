@@ -384,7 +384,7 @@
               "displayed_variants": "compact",
               "enable_variant_swapper": false,
               "prices_position": "right",
-              "displayed_compare_prices": "product",
+              "displayed_compare_prices": "automatic",
               "item_price_color": "#203040",
               "price_font_size": 15,
               "item_compare_price_color": "#5f6b81",
