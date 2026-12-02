@@ -477,7 +477,7 @@
               "discount_badge_border_radius": 4,
               "discount_badge_padding_vertical": 0,
               "discount_badge_padding_horizontal": 5,
-              "display_savings_badge": true,
+              "display_savings_badge": false,
               "savings_badge_use_theme_colors": false,
               "savings_badge_text": "You saved [price].00",
               "savings_badge_text_color": "#203040",
@@ -576,7 +576,7 @@
           "0935e47c-9604-4faa-b47a-d61ca49c0c16": {
             "type": "checkout_btn",
             "settings": {
-              "show_additional_checkout_buttons": true,
+              "show_additional_checkout_buttons": false,
               "override_theme_styles": true,
               "button_text": "Checkout securely",
               "display_price": false,
