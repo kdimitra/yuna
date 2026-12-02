@@ -525,7 +525,7 @@
         "b1": {
           "type": "row",
           "settings": {
-            "fallback": "yn-prob-glow.webp",
+            "fallback": "yn-prob-glow.webp", "image": "shopify://shop_images/prob-glow.webp",
             "alt": "A woman checking her tired, dull skin in the bathroom mirror",
             "number": "01",
             "label": "Skin that looks tired",
@@ -537,7 +537,7 @@
         "b2": {
           "type": "row",
           "settings": {
-            "fallback": "yn-prob-hours.webp",
+            "fallback": "yn-prob-hours.webp", "image": "shopify://shop_images/prob-hours.webp",
             "alt": "A woman sitting on her bed in the morning, still tired after a restless night",
             "number": "02",
             "label": "Restless nights",
@@ -662,7 +662,7 @@
     "rooted": {
       "type": "yn-image-text",
       "settings": {
-        "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain.webp",
+        "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain_23f69d8b-5774-4898-b584-05c4cd707c59.webp",
         "alt": "Wild lingzhi growing high in the misty Wuyi Mountains",
         "ratio": "4/3",
         "image_side": "left",
@@ -726,7 +726,7 @@
     "guarantee": {
       "type": "yn-image-text",
       "settings": {
-        "fallback": "yn-yn-tribe2.webp", "image": "shopify://shop_images/yn-tribe2.webp",
+        "fallback": "yn-yn-tribe2.webp", "image": "shopify://shop_images/yn-tribe2_70d3c366-0737-4e73-a98a-d01c60a70144.webp",
         "alt": "Friends from the YUNA beauty sleep club laughing together",
         "ratio": "4/3",
         "image_side": "right",
