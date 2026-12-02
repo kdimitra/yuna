@@ -322,6 +322,80 @@
       "cart-drawer": {
         "type": "cart-drawer",
         "blocks": {
+          "yn_upgrade": {
+            "type": "custom_html",
+            "settings": {
+              "position": "body",
+              "html_content": "<!-- yn-upgrade -->",
+              "margin_top": 16,
+              "margin_bottom": 4,
+              "padding_horizontal": 0
+            }
+          },
+          "yn_review": {
+            "type": "cart_customer_review",
+            "settings": {
+              "customer_name": "Jaslyn",
+              "review_text": "Two capsules before bed is now part of my night routine. I fall asleep more easily and wake up feeling fresher, even after a short night.",
+              "star_count": 5,
+              "show_verified_badge": true,
+              "card_background": "#FEF8F1",
+              "card_gradient_enabled": false,
+              "card_padding_vertical": 14,
+              "card_padding_horizontal": 16,
+              "card_padding_vertical_mobile": 12,
+              "card_padding_horizontal_mobile": 14,
+              "card_border_radius": 14,
+              "card_border_width": 0,
+              "card_border_style": "solid",
+              "card_border_color": "#ECE6DD",
+              "card_shadow": "none",
+              "card_max_width": 100,
+              "name_size": 14,
+              "name_size_mobile": 14,
+              "name_weight": "600",
+              "name_color": "#161B30",
+              "badge_icon_color": "#203040",
+              "star_size": 14,
+              "star_size_mobile": 14,
+              "star_color": "#F2B33D",
+              "star_gap": 1,
+              "star_gap_mobile": 1,
+              "review_size": 13,
+              "review_size_mobile": 13,
+              "review_weight": "400",
+              "review_color": "#4a5468",
+              "review_line_height": 1.5,
+              "margin_top": 12,
+              "margin_bottom": 16
+            }
+          },
+          "yn_guarantee": {
+            "type": "guarantee_badge",
+            "settings": {
+              "position": "footer",
+              "badge_text": "Secure checkout · 90-night risk-free guarantee",
+              "icon_type": "shield",
+              "font_size": 13,
+              "font_weight": "500",
+              "text_color": "#4a5468",
+              "icon_color": "#203040",
+              "icon_size": 16,
+              "alignment": "center",
+              "margin_top": 9,
+              "margin_bottom": 6
+            }
+          },
+          "yn_pay": {
+            "type": "payment_badges",
+            "settings": {
+              "enabled_payment_types": "",
+              "badge_height": 22,
+              "badge_gap": 4,
+              "margin_top": 0,
+              "margin_bottom": 8
+            }
+          },
           "926ea95f-fd8a-43e7-b215-de4f6cbc19f9": {
             "type": "checkpoints_bar",
             "settings": {
@@ -504,7 +578,7 @@
             "settings": {
               "show_additional_checkout_buttons": true,
               "override_theme_styles": true,
-              "button_text": "Checkout",
+              "button_text": "Checkout securely",
               "display_price": false,
               "show_compare_price_in_button": false,
               "price_separator": "",
@@ -543,15 +617,19 @@
         "block_order": [
           "926ea95f-fd8a-43e7-b215-de4f6cbc19f9",
           "097b7b4f-c0b8-4073-a06b-e6d49a5aad20",
+          "yn_upgrade",
+          "yn_review",
           "4f3e2a5f-006d-40ed-8370-49b15e0e427d",
-          "0935e47c-9604-4faa-b47a-d61ca49c0c16"
+          "0935e47c-9604-4faa-b47a-d61ca49c0c16",
+          "yn_guarantee",
+          "yn_pay"
         ],
         "custom_css": [
           ".cart-drawer__pinned-upsells {padding: 1.5rem 0rem 0rem 0rem; border-top: 1px solid rgba(0, 0, 0, 0.08); background: #1d3b1e;}"
         ],
         "settings": {
           "test_mode": false,
-          "heading_text": "Cart [count]",
+          "heading_text": "Your cart [count]",
           "heading_alignment": "flex-start",
           "heading_text_color": "#203040",
           "cart_badge_bg_color": "#ffffff",
