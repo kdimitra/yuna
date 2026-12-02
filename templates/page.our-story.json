@@ -32,7 +32,7 @@
         "overlay": 45
       }
     },
-    "mission": {
+    "lingzhi_hero": {"type": "yn-image-text", "settings": {"fallback": "yn-ings-lingzhi.webp", "image": "shopify://shop_images/yuna-sleep-ingredient-imperial-lingzhi.png", "alt": "Imperial Lingzhi™ mushroom, the hero ingredient in YUNA Daily Beauty Sleep™", "ratio": "1/1", "image_side": "left", "width": "wide", "mobile_image_first": true, "heading": "Our hero ingredient:", "accent": "Imperial Lingzhi™.", "heading_size": "m", "heading_weight": "yn-h--light", "text_size": "lg", "bg": "beige", "pt": "full", "pb": "full"}, "blocks": {"t": {"type": "tag", "settings": {"text": "Hero ingredient · 400 mg per serving"}}, "x": {"type": "text", "settings": {"text": "<p>Every serving of Daily Beauty Sleep™ is built around 400 mg of Imperial Lingzhi™ (reishi), the largest ingredient in our formula. This premium, antioxidant-rich lingzhi mushroom is harvested naturally in the Wuyi Mountains, China.</p><p>It works with jujube seed, poria and five more ingredients to support calm, restorative rest, so you wake up refreshed, with a natural glow.</p>"}}, "l1": {"type": "list_item", "settings": {"title": "400 mg", "aside": "per serving, our largest dose"}}, "l2": {"type": "list_item", "settings": {"title": "Wuyi Mountains", "aside": "harvested naturally"}}, "l3": {"type": "list_item", "settings": {"title": "Antioxidant rich", "aside": "for overnight renewal"}}, "b": {"type": "button", "settings": {"label": "Shop Daily Beauty Sleep™", "link": "/products/daily-beauty-sleep", "style": "solid", "mobile_after_image": false}}}, "block_order": ["t", "x", "l1", "l2", "l3", "b"]}, "mission": {
       "type": "yn-image-text",
       "settings": {
         "fallback": "yn-life-morning.webp", "image": "shopify://shop_images/life-morning.webp",
@@ -275,7 +275,7 @@
     }
   },
   "order": [
-    "hero",
+    "hero", "lingzhi_hero",
     "mission",
     "rooted",
     "better",
