@@ -18,9 +18,9 @@
         "button_label": "",
         "button_link": "",
         "button_style": "light",
-        "image": "shopify://shop_images/life-unwind_9d89d513-a4a7-45b5-b4d6-0dc0439c2854.webp",
+        "image": "shopify://shop_images/life-unwind_018b8a68-3489-4ac2-b12e-b85d868be1eb.webp",
         "fallback": "yn-sci-hero-desk.webp",
-        "image_m": "shopify://shop_images/life-unwind_9d89d513-a4a7-45b5-b4d6-0dc0439c2854.webp",
+        "image_m": "shopify://shop_images/life-unwind_018b8a68-3489-4ac2-b12e-b85d868be1eb.webp",
         "fallback_m": "yn-sci-hero-mob.webp",
         "alt": "",
         "focus_x": 65,
@@ -228,7 +228,7 @@
         "b3": {
           "type": "step",
           "settings": {
-            "image": "shopify://shop_images/life-unwind.webp",
+            "image": "shopify://shop_images/yn-tribe2-alt-topdown.webp",
             "fallback": "yn-life-unwind.webp",
             "alt": "A woman unwinding with herbal tea in the evening",
             "number": "03",
