@@ -247,7 +247,7 @@
         "b5"
       ],
       "settings": {
-        "image": "shopify://shop_images/lab-lingzhi.webp",
+        "image": "shopify://shop_images/lab-lingzhi_e06d8fc4-f0e2-4a48-b094-5e9b0480afb3.webp",
         "fallback": "yn-lab-lingzhi.webp",
         "alt": "A YUNA lab scientist testing Imperial Lingzhi™",
         "ratio": "4/3",
@@ -434,7 +434,7 @@
         "b2"
       ],
       "settings": {
-        "image": "shopify://shop_images/life-sleep-jar.webp",
+        "image": "shopify://shop_images/life-unwind.webp",
         "fallback": "yn-life-sleep-jar.webp",
         "alt": "A woman sleeping peacefully with her YUNA jar on the bedside table",
         "ratio": "4/3",
