@@ -539,7 +539,7 @@
         "b1": {
           "type": "row",
           "settings": {
-            "image": "shopify://shop_images/prob-glow.webp",
+            "image": "shopify://shop_images/prob-glow_95314b6e-d6a4-412b-b161-65ac2a178cc6.webp",
             "fallback": "yn-prob-glow.webp",
             "alt": "A woman checking her tired, dull skin in the bathroom mirror",
             "number": "01",
@@ -554,7 +554,7 @@
         "b2": {
           "type": "row",
           "settings": {
-            "image": "shopify://shop_images/prob-hours.webp",
+            "image": "shopify://shop_images/prob-hours_59569c3b-cca2-4efb-8df9-4b61ea54d9f1.webp",
             "fallback": "yn-prob-hours.webp",
             "alt": "A woman sitting on her bed in the morning, still tired after a restless night",
             "number": "02",
@@ -778,7 +778,7 @@
         "b2"
       ],
       "settings": {
-        "image": "shopify://shop_images/yn-tribe2-v2.webp",
+        "image": "shopify://shop_images/yn-tribe2_1d11716b-e742-40ce-95c6-bbb89ef8df2c.webp",
         "fallback": "yn-yn-tribe2.webp",
         "alt": "Friends from the YUNA beauty sleep club laughing together",
         "ratio": "4/3",
