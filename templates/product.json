@@ -7,27 +7,10 @@
  * made to this file may be overwritten.
  * ------------------------------------------------------------
  */
-/*
- * ------------------------------------------------------------
- * YUNA redesign template. Edit content in the theme editor.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
       "type": "yn-main-product",
-      "settings": {
-        "nights_per_unit": 30,
-        "unit_label": "bottle",
-        "sticky_atc": true,
-        "sticky_label": "Choose bundle",
-        "sticky_media": false,
-        "acc_icon": "plain",
-        "acc_title": "#161B30",
-        "acc_icon_color": "#161B30",
-        "acc_line": "#161B30",
-        "acc_text": "#3F4455"
-      },
       "blocks": {
         "rating": {
           "type": "rating",
@@ -88,6 +71,7 @@
             "label": "1 Bottle",
             "subtitle": "30 Night Trial",
             "quantity": 1,
+            "variant_match": "",
             "discount": 0,
             "show_save": true,
             "save_text": "Save [percent]%",
@@ -102,6 +86,7 @@
             "label": "3 Bottles",
             "subtitle": "90 Night Supply",
             "quantity": 3,
+            "variant_match": "",
             "price": 285,
             "discount": 0,
             "show_save": true,
@@ -117,6 +102,7 @@
             "label": "6 Bottles",
             "subtitle": "180 Night Supply",
             "quantity": 6,
+            "variant_match": "",
             "price": 558,
             "discount": 0,
             "show_save": true,
@@ -134,14 +120,6 @@
             "show_dynamic_checkout": false
           }
         },
-        "award": {
-          "type": "award",
-          "settings": {
-            "l1": "Award-winning",
-            "l2": "Formulation",
-            "text": "<p>Imperial Lingzhi™ and seven botanicals, <strong>formulated in Singapore</strong> for deeper rest and a morning glow. <a href=\"/pages/science\">Learn more</a></p>"
-          }
-        },
         "stock": {
           "type": "stock",
           "settings": {
@@ -157,6 +135,14 @@
             "t3": "Third-party\nlab tested"
           }
         },
+        "award": {
+          "type": "award",
+          "settings": {
+            "l1": "Award-winning",
+            "l2": "Formulation",
+            "text": "<p>Imperial Lingzhi™ and seven botanicals, <strong>formulated in Singapore</strong> for deeper rest and a morning glow. <a href=\"/pages/science\">Learn more</a></p>"
+          }
+        },
         "review": {
           "type": "review_card",
           "settings": {
@@ -168,7 +154,8 @@
           }
         },
         "highlights": {
-          "type": "highlights", "disabled": true,
+          "type": "highlights",
+          "disabled": true,
           "settings": {
             "lines": "Melatonin-free\n400 mg Imperial Lingzhi™ per serving\nFree delivery on every order"
           }
@@ -179,6 +166,8 @@
             "title": "Description",
             "source": "description",
             "content": "<p>Daily Beauty Sleep™ is a deep sleep supplement and beauty supplement in one, made for women who only get 5–6 hours of sleep. Each plant-based lingzhi capsule combines Imperial Lingzhi™, our hero herb from the Wuyi Mountains, with L-theanine, ashwagandha, five more botanicals and probiotics. Together they support restorative sleep, so you wake up refreshed, with a natural glow.</p>",
+            "table": "",
+            "page": "",
             "open": false
           }
         },
@@ -188,6 +177,8 @@
             "title": "Who it’s for",
             "source": "custom",
             "content": "<p>Made for busy women who only get 5–6 hours of sleep: working professionals, mums and anyone who wants to wake up feeling refreshed, with a natural glow. As a melatonin-free sleep aid, it suits nightly use without next-morning grogginess. Not recommended if you are pregnant or breastfeeding; check with your doctor first if you take medication or have a medical condition.</p>",
+            "table": "",
+            "page": "",
             "open": false
           }
         },
@@ -197,6 +188,8 @@
             "title": "How to use",
             "source": "custom",
             "content": "<p>Take 2 capsules daily, 30–60 minutes before bed. For the best results, make it a nightly ritual.</p>",
+            "table": "",
+            "page": "",
             "open": false
           }
         },
@@ -207,6 +200,7 @@
             "source": "custom",
             "content": "<p>Per serving: 2 capsules</p>",
             "table": "Imperial Lingzhi™ (Reishi) | 400 mg\nJujube Seed (Suan Zao Ren) | 90 mg\nPoria (Fu Ling) | 60 mg\nLily Bulb (Bai He) | 50 mg\nSilk Tree Bark (He Huan Pi) | 50 mg\nL-Theanine | 60 mg\nAshwagandha | 70 mg\nBiome Probiotics™ | 10 billion CFU",
+            "page": "",
             "open": false
           }
         },
@@ -216,6 +210,8 @@
             "title": "Quality & safety",
             "source": "custom",
             "content": "<p>Third-party lab tested. Made in a GMP and HACCP certified facility. A plant-based, natural, melatonin-free sleep aid. Not intended to diagnose, treat, cure or prevent any disease. If you are pregnant, breastfeeding, taking medication or have a medical condition, please check with your doctor first.</p>",
+            "table": "",
+            "page": "",
             "open": false
           }
         }
@@ -241,82 +237,22 @@
         "acc_how",
         "acc_facts",
         "acc_quality"
-      ]
-    },
-    "results": {
-      "type": "yn-stories",
+      ],
       "settings": {
-        "heading": "Real results in weeks.",
-        "accent": "Refreshed mornings.",
-        "text": "Real stories from women in Singapore who made Daily Beauty Sleep™ part of their nightly ritual.",
-        "layout": "grid",
-        "verified_label": "Verified customer",
-        "note": "Individual results may vary.",
-        "bg": "white",
-        "pt": "half",
-        "pb": "half"
-      },
-      "blocks": {
-        "b1": {
-          "type": "story",
-          "settings": {
-            "fallback": "yn-tst-ba.webp",
-            "alt": "Shi Hui on day 1 and after 3 weeks",
-            "tag": "After 3 weeks",
-            "title": "“Woke up with a glow”",
-            "quote": "I was sooo happy to see my face looking radiant in the mirror. Not only is my face happy, my mind feels rested!",
-            "name": "Shi Hui",
-            "verified": true,
-            "rating": 5
-          }
-        },
-        "b2": {
-          "type": "story",
-          "settings": {
-            "fallback": "yn-jiahui-sleepscore.webp",
-            "alt": "Jia Hui’s sleep score rising from 76 to 93",
-            "tag": "Sleep score 76 → 93",
-            "dark": true,
-            "title": "“Sleep quality improved”",
-            "quote": "On the first night, I found myself falling asleep with ease naturally after taking YUNA sleep before going to bed.",
-            "name": "Jia Hui",
-            "verified": true,
-            "rating": 5
-          }
-        },
-        "b3": {
-          "type": "story",
-          "settings": {
-            "fallback": "yn-tst-hold.webp",
-            "alt": "Jeslyn with her jar of YUNA",
-            "tag": "Light sleeper",
-            "title": "“Lesser disruptive nights”",
-            "quote": "I’m a light sleeper so I naturally toss around a lot at night. My hubby shared I move around lesser when I sleep now.",
-            "name": "Jeslyn",
-            "verified": true,
-            "rating": 5
-          }
-        }
-      },
-      "block_order": [
-        "b1",
-        "b2",
-        "b3"
-      ]
+        "nights_per_unit": 30,
+        "unit_label": "bottle",
+        "sticky_atc": true,
+        "sticky_label": "Choose bundle",
+        "sticky_media": false,
+        "acc_icon": "plain",
+        "acc_title": "#161b30",
+        "acc_icon_color": "#161b30",
+        "acc_line": "#161b30",
+        "acc_text": "#3f4455"
+      }
     },
     "timeline": {
       "type": "yn-timeline",
-      "settings": {
-        "heading": "Your night,",
-        "accent": "step by step.",
-        "text": "How Daily Beauty Sleep™ works with your body, from the first hour to the morning after.",
-        "button_label": "Start your 90 nights",
-        "button_link": "#offer",
-        "bg": "white",
-        "pt": "half",
-        "pb": "half",
-        "mobile_after_next": true
-      },
       "blocks": {
         "b1": {
           "type": "step",
@@ -360,21 +296,99 @@
         "b2",
         "b3",
         "b4"
-      ]
-    },
-    "ingredients": {
-      "type": "yn-ingredients", "disabled": true,
+      ],
       "settings": {
-        "heading": "8 premium ingredients.",
-        "accent": "One nightly ritual.",
-        "text": "From lingzhi and jujube seed to L-theanine and ashwagandha: eight natural ingredients in one herbal sleep aid.",
-        "style": "photo",
-        "button_label": "Shop Daily Beauty Sleep™",
+        "heading": "Your night,",
+        "accent": "step by step.",
+        "text": "How Daily Beauty Sleep™ works with your body, from the first hour to the morning after.",
+        "button_label": "Start your 90 nights",
         "button_link": "#offer",
+        "mobile_after_next": true,
         "bg": "white",
         "pt": "half",
         "pb": "half"
+      }
+    },
+    "results": {
+      "type": "yn-stories",
+      "blocks": {
+        "b1": {
+          "type": "story",
+          "settings": {
+            "fallback": "yn-tst-ba.webp",
+            "alt": "Shi Hui on day 1 and after 3 weeks",
+            "before_fallback": "",
+            "before_alt": "",
+            "before_label": "Before",
+            "after_label": "After",
+            "dark": false,
+            "tag": "After 3 weeks",
+            "rating": 5,
+            "title": "“Woke up with a glow”",
+            "quote": "I was sooo happy to see my face looking radiant in the mirror. Not only is my face happy, my mind feels rested!",
+            "name": "Shi Hui",
+            "verified": true
+          }
+        },
+        "b2": {
+          "type": "story",
+          "settings": {
+            "fallback": "yn-jiahui-sleepscore.webp",
+            "alt": "Jia Hui’s sleep score rising from 76 to 93",
+            "before_fallback": "",
+            "before_alt": "",
+            "before_label": "Before",
+            "after_label": "After",
+            "dark": true,
+            "tag": "Sleep score 76 → 93",
+            "rating": 5,
+            "title": "“Sleep quality improved”",
+            "quote": "On the first night, I found myself falling asleep with ease naturally after taking YUNA sleep before going to bed.",
+            "name": "Jia Hui",
+            "verified": true
+          }
+        },
+        "b3": {
+          "type": "story",
+          "settings": {
+            "fallback": "yn-tst-hold.webp",
+            "alt": "Jeslyn with her jar of YUNA",
+            "before_fallback": "",
+            "before_alt": "",
+            "before_label": "Before",
+            "after_label": "After",
+            "dark": false,
+            "tag": "Light sleeper",
+            "rating": 5,
+            "title": "“Lesser disruptive nights”",
+            "quote": "I’m a light sleeper so I naturally toss around a lot at night. My hubby shared I move around lesser when I sleep now.",
+            "name": "Jeslyn",
+            "verified": true
+          }
+        }
       },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "settings": {
+        "heading": "Real results in weeks.",
+        "accent": "Refreshed mornings.",
+        "accent_newline": false,
+        "text": "Real stories from women in Singapore who made Daily Beauty Sleep™ part of their nightly ritual.",
+        "layout": "grid",
+        "verified_label": "Verified customer",
+        "note": "Individual results may vary.",
+        "button_label": "",
+        "button_link": "",
+        "bg": "white",
+        "pt": "half",
+        "pb": "half"
+      }
+    },
+    "ingredients": {
+      "type": "yn-ingredients",
       "blocks": {
         "b1": {
           "type": "ingredient",
@@ -466,22 +480,207 @@
         "b6",
         "b7",
         "b8"
-      ]
-    },
-    "lingzhi_hero": {"type": "yn-image-text", "settings": {"fallback": "yn-ings-lingzhi.webp", "image": "shopify://shop_images/YUNA-lingzhi-tray-clean.jpg", "alt": "YUNA Daily Beauty Sleep™ jar with Imperial Lingzhi™ and jujube on a glass tray", "ratio": "4/5", "image_side": "right", "width": "wide", "mobile_image_first": true, "heading": "Rooted in", "accent": "Imperial Lingzhi™.", "heading_size": "m", "heading_weight": "yn-h--light", "text_size": "lg", "bg": "beige", "pt": "full", "pb": "full"}, "blocks": {"t": {"type": "tag", "settings": {"text": "Hero ingredient · 400 mg per serving"}}, "x": {"type": "text", "settings": {"text": "<p>Every serving is built around 400 mg of Imperial Lingzhi™ (reishi), the largest ingredient in the formula. This premium, antioxidant-rich lingzhi mushroom is harvested naturally in the Wuyi Mountains, China.</p><p>Paired with jujube seed, poria and five more ingredients, it supports calm, restorative rest, so you wake up refreshed, with a natural glow.</p>"}}, "l1": {"type": "list_item", "settings": {"title": "400 mg", "aside": "per serving, our largest dose"}}, "l2": {"type": "list_item", "settings": {"title": "Wuyi Mountains", "aside": "harvested naturally"}}, "l3": {"type": "list_item", "settings": {"title": "Antioxidant rich", "aside": "for overnight renewal"}}}, "block_order": ["t", "x", "l1", "l2", "l3"]}, "ingredients_sci": {"type": "yn-sci-ingredients", "settings": {"heading": "8 premium ingredients.", "accent": "One nightly ritual.", "text": "<p>From lingzhi and jujube seed to L-theanine and ashwagandha: eight natural ingredients in one herbal sleep aid.</p>", "button_label": "", "button_link": "", "bg": "#FFFFFF", "pt": 36, "pb": 36, "pt_m": 22, "pb_m": 22}, "blocks": {"b1": {"type": "ingredient", "settings": {"fallback": "yn-ingt-lingzhi.webp", "name": "Imperial Lingzhi™", "text": "A premium lingzhi reishi mushroom, harvested naturally in the Wuyi Mountains and rich in antioxidants.", "pill": "Rest & repair", "dose": "400 mg"}}, "b2": {"type": "ingredient", "settings": {"fallback": "yn-ingt-jujube.webp", "name": "Jujube Seed", "text": "A time-honoured herb for sleep that helps you relax into sleep more easily.", "pill": "Sleep deeper", "dose": "90 mg"}}, "b3": {"type": "ingredient", "settings": {"fallback": "yn-ingt-poria.webp", "name": "Fu Ling", "text": "Also called poria. Works with Imperial Lingzhi™ to support calm, restorative rest.", "pill": "Calm & de-stress", "dose": "60 mg"}}, "b4": {"type": "ingredient", "settings": {"fallback": "yn-ingt-ashwagandha.webp", "name": "Ashwagandha", "text": "An adaptogenic root that helps quiet a busy mind, so you can let go of the day.", "pill": "Adaptogenic herb", "dose": "70 mg"}}, "b5": {"type": "ingredient", "settings": {"fallback": "yn-ingt-lily.webp", "name": "Lily Bulb", "text": "A time-honoured herb for sleep, traditionally used to nourish and rejuvenate.", "pill": "Nourish & rejuvenate", "dose": "50 mg"}}, "b6": {"type": "ingredient", "settings": {"fallback": "yn-ingt-silktree.webp", "name": "Silk Tree Bark", "text": "A time-honoured herb for sleep that helps you relax and unwind at night.", "pill": "Relax & unwind", "dose": "50 mg"}}, "b7": {"type": "ingredient", "settings": {"fallback": "yn-ingt-theanine.webp", "name": "L-Theanine", "text": "An amino acid from green tea that helps quiet a busy mind before bed.", "pill": "Amino acid", "dose": "60 mg"}}, "b8": {"type": "ingredient", "settings": {"fallback": "yn-ingt-probiotics.webp", "name": "Biome Probiotics™", "text": "Probiotics that support your skin from within, so you wake up refreshed.", "pill": "Gut-skin rebalance", "dose": "10 bn CFU"}}}, "block_order": ["b1", "b2", "b3", "b4", "b5", "b6", "b7", "b8"]}, "comparison": {
-      "type": "yn-comparison",
+      ],
+      "disabled": true,
       "settings": {
-        "heading": "Not just another",
-        "accent": "sleep supplement.",
-        "text": "Choosing the best sleep supplement? Here’s how Daily Beauty Sleep™ compares with typical sleep aids and sleep gummies.",
-        "us_label": "YUNA Sleep",
-        "us_fallback": "yn-cmp-yuna-jar.webp",
-        "them_label": "Typical sleep aids",
-        "them_fallback": "yn-cmp-other-bottle.webp",
+        "heading": "8 premium ingredients.",
+        "accent": "One nightly ritual.",
+        "text": "From lingzhi and jujube seed to L-theanine and ashwagandha: eight natural ingredients in one herbal sleep aid.",
+        "style": "photo",
+        "button_label": "Shop Daily Beauty Sleep™",
+        "button_link": "#offer",
         "bg": "white",
         "pt": "half",
         "pb": "half"
+      }
+    },
+    "lingzhi_hero": {
+      "type": "yn-image-text",
+      "blocks": {
+        "t": {
+          "type": "tag",
+          "settings": {
+            "text": "Hero ingredient · 400 mg per serving"
+          }
+        },
+        "x": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every serving is built around 400 mg of Imperial Lingzhi™ (reishi), the largest ingredient in the formula. This premium, antioxidant-rich lingzhi mushroom is harvested naturally in the Wuyi Mountains, China.</p><p>Paired with jujube seed, poria and five more ingredients, it supports calm, restorative rest, so you wake up refreshed, with a natural glow.</p>"
+          }
+        },
+        "l1": {
+          "type": "list_item",
+          "settings": {
+            "title": "400 mg",
+            "aside": "per serving, our largest dose"
+          }
+        },
+        "l2": {
+          "type": "list_item",
+          "settings": {
+            "title": "Wuyi Mountains",
+            "aside": "harvested naturally"
+          }
+        },
+        "l3": {
+          "type": "list_item",
+          "settings": {
+            "title": "Antioxidant rich",
+            "aside": "for overnight renewal"
+          }
+        }
       },
+      "block_order": [
+        "t",
+        "x",
+        "l1",
+        "l2",
+        "l3"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/YUNA-lingzhi-tray-mobile-3x4.jpg",
+        "fallback": "yn-ings-lingzhi.webp",
+        "alt": "YUNA Daily Beauty Sleep™ jar with Imperial Lingzhi™ and jujube on a glass tray",
+        "ratio": "4/5",
+        "image_side": "right",
+        "width": "wide",
+        "mobile_image_first": true,
+        "heading": "Rooted in",
+        "accent": "Imperial Lingzhi™.",
+        "heading_size": "m",
+        "heading_weight": "yn-h--light",
+        "text_size": "lg",
+        "bg": "beige",
+        "pt": "full",
+        "pb": "full"
+      }
+    },
+    "ingredients_sci": {
+      "type": "yn-sci-ingredients",
+      "blocks": {
+        "b1": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-lingzhi.webp",
+            "name": "Imperial Lingzhi™",
+            "text": "A premium lingzhi reishi mushroom, harvested naturally in the Wuyi Mountains and rich in antioxidants.",
+            "pill": "Rest & repair",
+            "dose": "400 mg"
+          }
+        },
+        "b2": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-jujube.webp",
+            "name": "Jujube Seed",
+            "text": "A time-honoured herb for sleep that helps you relax into sleep more easily.",
+            "pill": "Sleep deeper",
+            "dose": "90 mg"
+          }
+        },
+        "b3": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-poria.webp",
+            "name": "Fu Ling",
+            "text": "Also called poria. Works with Imperial Lingzhi™ to support calm, restorative rest.",
+            "pill": "Calm & de-stress",
+            "dose": "60 mg"
+          }
+        },
+        "b4": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-ashwagandha.webp",
+            "name": "Ashwagandha",
+            "text": "An adaptogenic root that helps quiet a busy mind, so you can let go of the day.",
+            "pill": "Adaptogenic herb",
+            "dose": "70 mg"
+          }
+        },
+        "b5": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-lily.webp",
+            "name": "Lily Bulb",
+            "text": "A time-honoured herb for sleep, traditionally used to nourish and rejuvenate.",
+            "pill": "Nourish & rejuvenate",
+            "dose": "50 mg"
+          }
+        },
+        "b6": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-silktree.webp",
+            "name": "Silk Tree Bark",
+            "text": "A time-honoured herb for sleep that helps you relax and unwind at night.",
+            "pill": "Relax & unwind",
+            "dose": "50 mg"
+          }
+        },
+        "b7": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-theanine.webp",
+            "name": "L-Theanine",
+            "text": "An amino acid from green tea that helps quiet a busy mind before bed.",
+            "pill": "Amino acid",
+            "dose": "60 mg"
+          }
+        },
+        "b8": {
+          "type": "ingredient",
+          "settings": {
+            "fallback": "yn-ingt-probiotics.webp",
+            "name": "Biome Probiotics™",
+            "text": "Probiotics that support your skin from within, so you wake up refreshed.",
+            "pill": "Gut-skin rebalance",
+            "dose": "10 bn CFU"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8"
+      ],
+      "settings": {
+        "heading": "8 premium ingredients.",
+        "accent": "One nightly ritual.",
+        "text": "<p>From lingzhi and jujube seed to L-theanine and ashwagandha: eight natural ingredients in one herbal sleep aid.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "solid",
+        "visible": "4.17",
+        "show_arrows": true,
+        "mobile_layout": "acc",
+        "radius": 18,
+        "bg": "#ffffff",
+        "heading_color": "#161b30",
+        "accent_color": "#161b30",
+        "text_color": "#575b6a",
+        "card_bg": "#ffffff",
+        "image_bg": "#ffffff",
+        "frame_color": "#e8e8ea",
+        "line_color": "#ece6dd",
+        "pill_bg": "#fef8f1",
+        "pill_fg": "#161b30",
+        "dose_color": "#161b30",
+        "arrow_border": "#e6ded3",
+        "pt": 36,
+        "pb": 36,
+        "pt_m": 22,
+        "pb_m": 22
+      }
+    },
+    "comparison": {
+      "type": "yn-comparison",
       "blocks": {
         "b1": {
           "type": "row",
@@ -557,21 +756,22 @@
         "b4",
         "b5",
         "b6"
-      ]
-    },
-    "loved": {
-      "type": "yn-ugc-wall",
+      ],
       "settings": {
-        "heading": "Loved by",
-        "accent": "Singaporeans.",
-        "rating": "4.9",
-        "rating_text": "10,000+ nightly rituals",
-        "button_label": "",
-        "speed": 40,
+        "heading": "Not just another",
+        "accent": "sleep supplement.",
+        "text": "Choosing the best sleep supplement? Here’s how Daily Beauty Sleep™ compares with typical sleep aids and sleep gummies.",
+        "us_label": "YUNA Sleep",
+        "us_fallback": "yn-cmp-yuna-jar.webp",
+        "them_label": "Typical sleep aids",
+        "them_fallback": "yn-cmp-other-bottle.webp",
         "bg": "white",
         "pt": "half",
         "pb": "half"
-      },
+      }
+    },
+    "loved": {
+      "type": "yn-ugc-wall",
       "blocks": {
         "b1": {
           "type": "photo",
@@ -705,22 +905,22 @@
         "b8",
         "b9",
         "b10"
-      ]
-    },
-    "reels": {
-      "type": "yn-reels",
+      ],
       "settings": {
-        "heading": "Why women are",
-        "accent": "making it their ritual.",
-        "text": "Busy women in Singapore, in their own words.",
+        "heading": "Loved by",
+        "accent": "Singaporeans.",
         "rating": "4.9",
         "rating_text": "10,000+ nightly rituals",
-        "verified_label": "Verified customer",
-        "speed": 28,
+        "button_label": "",
+        "button_link": "",
+        "speed": 40,
         "bg": "white",
         "pt": "half",
         "pb": "half"
-      },
+      }
+    },
+    "reels": {
+      "type": "yn-reels",
       "blocks": {
         "b1": {
           "type": "video",
@@ -794,25 +994,27 @@
         "b5",
         "b6",
         "b7"
-      ]
-    },
-    "reviews": {
-      "type": "yn-reviews",
+      ],
       "settings": {
-        "heading": "Happy",
-        "accent": "Customers.",
-        "text": "",
-        "anchor": "reviews",
-        "write_label": "",
-        "max_width": 980,
+        "heading": "Why women are",
+        "accent": "making it their ritual.",
+        "text": "Busy women in Singapore, in their own words.",
+        "rating": "4.9",
+        "rating_text": "10,000+ nightly rituals",
+        "verified_label": "Verified customer",
+        "speed": 28,
         "bg": "white",
         "pt": "half",
         "pb": "half"
-      },
+      }
+    },
+    "reviews": {
+      "type": "yn-reviews",
       "blocks": {
         "judgeme": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
+            "review_data": "sample_data",
             "max_width": 1200,
             "show_shop_reviews": false,
             "empty_state": "empty_widget"
@@ -821,20 +1023,46 @@
       },
       "block_order": [
         "judgeme"
-      ]
+      ],
+      "settings": {
+        "heading": "Happy",
+        "accent": "Customers.",
+        "text": "",
+        "anchor": "reviews",
+        "product": "",
+        "max_width": 980,
+        "max_reviews": 6,
+        "excerpt": 150,
+        "name_format": "initial",
+        "show_verified": false,
+        "verified_label": "Verified buyer",
+        "show_gallery": true,
+        "gallery_assets": "yn-cust-chloe-product.webp\nyn-cust-kath-product.webp\nyn-cust-keisha-product.webp\nyn-cust-liza-product.webp\nyn-cust-melina-product.webp\nyn-cust-patricia-product.webp\nyn-cust-yuenyung-product.webp\nyn-ugc-carmen.webp",
+        "app_mode": "button",
+        "summary_text": "Based on [count] reviews",
+        "summary_text_one": "Based on [count] review",
+        "tab_label": "Reviews",
+        "sort_label": "Sort reviews",
+        "sort_recent": "Most recent",
+        "sort_photos": "With photos",
+        "sort_high": "Highest rating",
+        "sort_low": "Lowest rating",
+        "empty_photos": "No reviews with photos yet.",
+        "more_label": "Read more",
+        "write_label": "",
+        "all_label": "See all [count] reviews",
+        "star_color": "#575b6a",
+        "bar_color": "#161b30",
+        "track_color": "#ede5d9",
+        "avatar_bg": "#eadfd2",
+        "line_color": "#e8e9ec",
+        "bg": "white",
+        "pt": "half",
+        "pb": "half"
+      }
     },
     "faq": {
       "type": "yn-faq",
-      "settings": {
-        "heading": "Frequently asked",
-        "accent": "questions.",
-        "text": "",
-        "anchor": "faq",
-        "schema_markup": true,
-        "bg": "white",
-        "pt": "half",
-        "pb": "full"
-      },
       "blocks": {
         "b1": {
           "type": "question",
@@ -902,7 +1130,23 @@
         "b6",
         "b7",
         "b8"
-      ]
+      ],
+      "settings": {
+        "heading": "Frequently asked",
+        "accent": "questions.",
+        "text": "",
+        "anchor": "faq",
+        "schema_markup": true,
+        "sticky_heading": false,
+        "icon_style": "plain",
+        "question_color": "#575b6a",
+        "answer_color": "#575b6a",
+        "icon_color": "#161b30",
+        "line_color": "#161b30",
+        "bg": "white",
+        "pt": "half",
+        "pb": "full"
+      }
     }
   },
   "order": [
@@ -910,7 +1154,8 @@
     "timeline",
     "results",
     "ingredients",
-    "lingzhi_hero", "ingredients_sci",
+    "lingzhi_hero",
+    "ingredients_sci",
     "comparison",
     "loved",
     "reels",
