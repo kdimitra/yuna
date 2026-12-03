@@ -132,7 +132,7 @@
         "b2"
       ],
       "settings": {
-        "image": "shopify://shop_images/life-sleep-jar_7a3d4e2b-a231-41fe-beeb-9d33d822c71e.webp",
+        "image": "shopify://shop_images/yn-tribe2-alt-topdown.webp",
         "fallback": "yn-life-morning.webp",
         "alt": "A woman starting her morning refreshed",
         "ratio": "4/3",
@@ -180,7 +180,7 @@
         "b3"
       ],
       "settings": {
-        "image": "shopify://shop_images/YUNA-lingzhi-tray-clean.jpg",
+        "image": "shopify://shop_images/pdp-lux-ritual_8390b752-235b-4567-9e12-42f0271888c0.webp",
         "fallback": "yn-lingzhi-farm.webp",
         "alt": "Growers hand-harvesting lingzhi from hardwood logs in the Wuyi Mountains",
         "ratio": "4/3",
@@ -254,8 +254,8 @@
         "image_side": "left",
         "width": "wide",
         "mobile_image_first": true,
-        "heading": "Our ingredient",
-        "accent": "secrets.",
+        "heading": "What makes YUNA",
+        "accent": "unique.",
         "heading_size": "m",
         "heading_weight": "yn-h--light",
         "text_size": "lg",
@@ -302,7 +302,7 @@
         "b4"
       ],
       "settings": {
-        "image": "shopify://shop_images/lingzhi-mountain-v2.webp",
+        "image": "shopify://shop_images/lingzhi-mountain-option-B.webp",
         "fallback": "yn-lingzhi-mountain.webp",
         "alt": "YUNA Daily Beauty Sleep™ jars with Imperial Lingzhi™",
         "ratio": "4/5",
