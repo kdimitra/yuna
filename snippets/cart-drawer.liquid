@@ -1268,6 +1268,8 @@
                                       {%- endif -%}
                                     </div>
 
+                                    {%- if item.product.handle == 'daily-beauty-sleep' -%}{%- assign yq = item.quantity -%}<p class="yn-ci__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 12.6V4.5C3 3.7 3.7 3 4.5 3h8.1c.4 0 .8.2 1.1.4l7.9 7.9c.6.6.6 1.5 0 2.1l-8.1 8.1c-.6.6-1.5.6-2.1 0l-7.9-7.9c-.3-.3-.5-.7-.5-1.1zM7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>{{ yq | times: 30 }} Night Supply</p>{%- if yq < 6 -%}{%- if yq < 3 -%}{%- assign yn_need = 3 | minus: yq -%}{%- assign yn_off = 10200 -%}{%- assign yn_to = 3 -%}{%- else -%}{%- assign yn_need = 6 | minus: yq -%}{%- assign yn_off = 21600 -%}{%- assign yn_to = 6 -%}{%- endif -%}<button type="button" class="yn-ci__pill" onclick="var i=this.closest('.cart-item').querySelector('input.quantity__input');if(i){this.disabled=true;i.value={{ yn_to }};i.dispatchEvent(new Event('change',{bubbles:true}))}">Add {{ yn_need }} more to get {{ yn_off | money }} off</button>{%- endif -%}{%- endif -%}
+
                                     {%- if item.product.has_only_default_variant == false or item.properties != blank -%}
                                       {% assign has_props = true %}
                                       <dl>
@@ -1475,7 +1477,7 @@
                                           <span class="price--end regular-price" style="color: {{ block.settings.item_price_color }}; font-size: {{ block.settings.price_font_size }}px; letter-spacing: 0;">
                                             {{ item.final_line_price | money }}
                                           </span>
-                                        </div>
+                                        </div>{%- assign yn_pct = item_saving | times: 100 | divided_by: compare_price -%}{%- if yn_pct > 0 -%}<span class="yn-ci__save"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 12.6V4.5C3 3.7 3.7 3 4.5 3h8.1c.4 0 .8.2 1.1.4l7.9 7.9c.6.6.6 1.5 0 2.1l-8.1 8.1c-.6.6-1.5.6-2.1 0l-7.9-7.9c-.3-.3-.5-.7-.5-1.1zM7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>You save {{ yn_pct }}%</span>{%- endif -%}
                                       {% else %}
                                         {% liquid
                                           assign total_compare_price = total_compare_price | plus: item.original_line_price
