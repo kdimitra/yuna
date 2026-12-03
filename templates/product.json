@@ -539,10 +539,10 @@
         "l3"
       ],
       "settings": {
-        "image": "shopify://shop_images/YUNA-lingzhi-tray-mobile-3x4.jpg",
+        "image": "shopify://shop_images/YUNA-lingzhi-tray-desktop-16x9.jpg",
         "fallback": "yn-ings-lingzhi.webp",
         "alt": "YUNA Daily Beauty Sleep™ jar with Imperial Lingzhi™ and jujube on a glass tray",
-        "ratio": "4/5",
+        "ratio": "1/1",
         "image_side": "right",
         "width": "wide",
         "mobile_image_first": true,
