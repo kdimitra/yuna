@@ -539,7 +539,7 @@
         "b1": {
           "type": "row",
           "settings": {
-            "image": "shopify://shop_images/prob-glow_95314b6e-d6a4-412b-b161-65ac2a178cc6.webp",
+            "image": "shopify://shop_images/prob-glow_d0ac8ffb-923f-4a8e-bdf0-7235753f767c.webp",
             "fallback": "yn-prob-glow.webp",
             "alt": "A woman checking her tired, dull skin in the bathroom mirror",
             "number": "01",
@@ -554,7 +554,7 @@
         "b2": {
           "type": "row",
           "settings": {
-            "image": "shopify://shop_images/prob-hours_59569c3b-cca2-4efb-8df9-4b61ea54d9f1.webp",
+            "image": "shopify://shop_images/prob-hours_f96cdb30-d041-4d2e-8502-4229349a26f2.webp",
             "fallback": "yn-prob-hours.webp",
             "alt": "A woman sitting on her bed in the morning, still tired after a restless night",
             "number": "02",
