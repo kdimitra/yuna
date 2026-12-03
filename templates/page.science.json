@@ -18,9 +18,9 @@
         "button_label": "",
         "button_link": "",
         "button_style": "light",
-        "image": "shopify://shop_images/life-unwind_018b8a68-3489-4ac2-b12e-b85d868be1eb.webp",
+        "image": "shopify://shop_images/yn-hero-night-d_a4bb0c7b-c4be-414b-95cc-ed4933dd70dc.webp",
         "fallback": "yn-sci-hero-desk.webp",
-        "image_m": "shopify://shop_images/life-unwind_83d44070-a13e-41d2-908a-ea9962685294.webp",
+        "image_m": "shopify://shop_images/yn-hero-night-m_56290033-0083-4d13-bb49-79eaf228558b.webp",
         "fallback_m": "yn-sci-hero-mob.webp",
         "alt": "",
         "focus_x": 65,
@@ -29,7 +29,7 @@
         "align": "left",
         "text_width": 560,
         "heading_size": 63,
-        "height_d": 600,
+        "height_d": 650,
         "height_m": 520,
         "m_position": "top",
         "pt_m": 150,
@@ -206,7 +206,7 @@
         "b1": {
           "type": "step",
           "settings": {
-            "image": "shopify://shop_images/lingzhi-mountain-v2.webp",
+            "image": "shopify://shop_images/lingzhi-mountain-option-A.webp",
             "fallback": "yn-lingzhi-mountain.webp",
             "alt": "Lingzhi growing in the Wuyi Mountains",
             "number": "01",
@@ -217,7 +217,7 @@
         "b2": {
           "type": "step",
           "settings": {
-            "image": "shopify://shop_images/lab-lingzhi.webp",
+            "image": "shopify://shop_images/lab-lingzhi-option-B.webp",
             "fallback": "yn-lab-lingzhi.webp",
             "alt": "A scientist testing lingzhi in the lab",
             "number": "02",
