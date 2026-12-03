@@ -7,88 +7,65 @@
  * made to this file may be overwritten.
  * ------------------------------------------------------------
  */
-/*
- * ------------------------------------------------------------
- * YUNA redesign template. Edit content in the theme editor.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "hero": {
       "type": "yn-hero",
-      "settings": {
-        "height_d": 700,
-        "height_m": 640,
-        "copy_width": 760,
-        "interval": 4,
-        "show_dots": true,
-        "show_award": true,
-        "award_l1": "Award-winning",
-        "award_l2": "Formulation",
-        "show_rating": true,
-        "rating_value": "4.9",
-        "rating_text": "10,000+ Nightly Rituals",
-        "title": "Reclaim your beauty sleep.",
-        "title_accent": "Wake up glowing.",
-        "lead": "Sleep 6 hours, wake up like 8. A melatonin-free sleep supplement with Imperial Lingzhi™ for deeper rest and a morning glow.",
-        "button_label": "Shop Daily Beauty Sleep™",
-        "note": "From S$3.10 a night · 2 capsules before bed"
-      },
       "blocks": {
         "b1": {
           "type": "slide",
           "settings": {
             "name": "Morning",
             "fallback_d": "yn-yn-hero-wake-d.webp",
-            "fallback_m": "yn-yn-hero-wake-m3.webp",
-            "alt": "A woman waking up glowing in bed in the morning, with the YUNA Daily Beauty Sleep™ jar on her pillow",
             "focal_d": "70% 45%",
+            "fallback_m": "yn-yn-hero-wake-m3.webp",
             "focal_m": "50% 30%",
             "zoom_m": 124,
+            "zoom_origin_m": "56% 74%",
+            "alt": "A woman waking up glowing in bed in the morning, with the YUNA Daily Beauty Sleep™ jar on her pillow",
             "overlay_style": "glow",
-            "overlay_color": "#161B30",
-            "overlay_d": 0,
-            "overlay_m": 76,
-            "title_color": "#161B30",
-            "accent_color": "#161B30",
-            "lead_color": "#4F5263",
-            "note_color": "#4F5263",
-            "award_color": "#161B30",
-            "laurel": "light",
-            "rate_bg": "#FFFFFF",
-            "rate_bg_opacity": 50,
-            "rate_border": "#FFFFFF",
-            "rate_border_opacity": 56,
-            "rate_text": "#161B30",
-            "star_color": "#F2B33D",
-            "btn_bg": "#161B30",
-            "btn_text": "#FFFDFB",
-            "btn_border": "#161B30",
-            "btn_hover_bg": "#0D1020",
-            "btn_hover_text": "#FFFFFF",
-            "feat_style": "card",
-            "feat_title": "#161B30",
-            "feat_text": "#4F5263",
-            "feat_icon": "#161B30",
-            "feat_icon_border": "#161B30",
-            "feat_icon_border_opacity": 22,
-            "feat_icon_bg": "#FFFFFF",
-            "feat_icon_bg_opacity": 70,
-            "feat_box_bg": "#FFFDFB",
-            "feat_box_opacity": 72,
-            "feat_line": "#FFFFFF",
-            "feat_line_opacity": 18,
-            "dot_color": "#161B30",
-            "m_title": "#FFFFFF",
-            "m_accent": "#E9DCC8",
-            "m_lead": "#E8E9ED",
-            "m_btn_bg": "#FFFFFF",
-            "m_btn_text": "#161B30",
-            "glow_color": "#FFF9F2",
+            "glow_color": "#fff9f2",
             "glow_strength": 100,
             "glow_width": 38,
-            "zoom_origin_m": "56% 74%",
-            "overlay_m_style": "even"
+            "overlay_color": "#161b30",
+            "overlay_d": 0,
+            "overlay_m_style": "even",
+            "overlay_m": 76,
+            "title_color": "#161b30",
+            "accent_color": "#161b30",
+            "lead_color": "#4f5263",
+            "note_color": "#4f5263",
+            "award_color": "#161b30",
+            "laurel": "light",
+            "rate_bg": "#ffffff",
+            "rate_bg_opacity": 50,
+            "rate_border": "#ffffff",
+            "rate_border_opacity": 56,
+            "rate_text": "#161b30",
+            "star_color": "#f2b33d",
+            "btn_bg": "#161b30",
+            "btn_text": "#fffdfb",
+            "btn_border": "#161b30",
+            "btn_hover_bg": "#0d1020",
+            "btn_hover_text": "#ffffff",
+            "feat_style": "card",
+            "feat_title": "#161b30",
+            "feat_text": "#4f5263",
+            "feat_icon": "#161b30",
+            "feat_icon_border": "#161b30",
+            "feat_icon_border_opacity": 22,
+            "feat_icon_bg": "#ffffff",
+            "feat_icon_bg_opacity": 70,
+            "feat_box_bg": "#fffdfb",
+            "feat_box_opacity": 72,
+            "feat_line": "#ffffff",
+            "feat_line_opacity": 18,
+            "dot_color": "#161b30",
+            "m_title": "#ffffff",
+            "m_accent": "#e9dcc8",
+            "m_lead": "#e8e9ed",
+            "m_btn_bg": "#ffffff",
+            "m_btn_text": "#161b30"
           }
         },
         "b2": {
@@ -96,52 +73,55 @@
           "settings": {
             "name": "Night",
             "fallback_d": "yn-yn-hero-night-d.webp",
-            "fallback_m": "yn-yn-hero-night-m.webp",
-            "alt": "A woman sleeping peacefully at night with the YUNA jar on the bedside table",
             "focal_d": "82% 50%",
+            "fallback_m": "yn-yn-hero-night-m.webp",
             "focal_m": "4% 60%",
             "zoom_m": 130,
-            "overlay_style": "left",
-            "overlay_color": "#0C1020",
-            "overlay_d": 55,
-            "overlay_m": 55,
-            "title_color": "#FFFFFF",
-            "accent_color": "#E9DCC8",
-            "lead_color": "#E6E7EB",
-            "note_color": "#E6E7EB",
-            "award_color": "#FFFFFF",
-            "laurel": "light",
-            "rate_bg": "#FFFFFF",
-            "rate_bg_opacity": 14,
-            "rate_border": "#FFFFFF",
-            "rate_border_opacity": 32,
-            "rate_text": "#FFFFFF",
-            "star_color": "#F2B33D",
-            "btn_bg": "#FFFFFF",
-            "btn_text": "#161B30",
-            "btn_border": "#FFFFFF",
-            "btn_hover_bg": "#E9DCC8",
-            "btn_hover_text": "#161B30",
-            "feat_style": "line",
-            "feat_title": "#FFFFFF",
-            "feat_text": "#BFC1CA",
-            "feat_icon": "#FFFFFF",
-            "feat_icon_border": "#FFFFFF",
-            "feat_icon_border_opacity": 36,
-            "feat_icon_bg": "#FFFFFF",
-            "feat_icon_bg_opacity": 0,
-            "feat_box_bg": "#FFFFFF",
-            "feat_box_opacity": 0,
-            "feat_line": "#FFFFFF",
-            "feat_line_opacity": 18,
-            "dot_color": "#FFFFFF",
-            "m_title": "#FFFFFF",
-            "m_accent": "#E9DCC8",
-            "m_lead": "#E8E9ED",
-            "m_btn_bg": "#FFFFFF",
-            "m_btn_text": "#161B30",
             "zoom_origin_m": "2% 80%",
-            "overlay_m_style": "soft"
+            "alt": "A woman sleeping peacefully at night with the YUNA jar on the bedside table",
+            "overlay_style": "left",
+            "glow_color": "#fff9f2",
+            "glow_strength": 100,
+            "glow_width": 38,
+            "overlay_color": "#0c1020",
+            "overlay_d": 55,
+            "overlay_m_style": "soft",
+            "overlay_m": 55,
+            "title_color": "#ffffff",
+            "accent_color": "#e9dcc8",
+            "lead_color": "#e6e7eb",
+            "note_color": "#e6e7eb",
+            "award_color": "#ffffff",
+            "laurel": "light",
+            "rate_bg": "#ffffff",
+            "rate_bg_opacity": 14,
+            "rate_border": "#ffffff",
+            "rate_border_opacity": 32,
+            "rate_text": "#ffffff",
+            "star_color": "#f2b33d",
+            "btn_bg": "#ffffff",
+            "btn_text": "#161b30",
+            "btn_border": "#ffffff",
+            "btn_hover_bg": "#e9dcc8",
+            "btn_hover_text": "#161b30",
+            "feat_style": "line",
+            "feat_title": "#ffffff",
+            "feat_text": "#bfc1ca",
+            "feat_icon": "#ffffff",
+            "feat_icon_border": "#ffffff",
+            "feat_icon_border_opacity": 36,
+            "feat_icon_bg": "#ffffff",
+            "feat_icon_bg_opacity": 0,
+            "feat_box_bg": "#ffffff",
+            "feat_box_opacity": 0,
+            "feat_line": "#ffffff",
+            "feat_line_opacity": 18,
+            "dot_color": "#ffffff",
+            "m_title": "#ffffff",
+            "m_accent": "#e9dcc8",
+            "m_lead": "#e8e9ed",
+            "m_btn_bg": "#ffffff",
+            "m_btn_text": "#161b30"
           }
         },
         "b3": {
@@ -175,16 +155,32 @@
         "b3",
         "b4",
         "b5"
-      ]
+      ],
+      "settings": {
+        "height_d": 700,
+        "height_m": 640,
+        "copy_width": 760,
+        "interval": 4,
+        "show_dots": true,
+        "show_award": true,
+        "award_l1": "Award-winning",
+        "award_l2": "Formulation",
+        "show_rating": true,
+        "rating_value": "4.9",
+        "rating_text": "10,000+ Nightly Rituals",
+        "use_product_rating": false,
+        "rating_product": "",
+        "title": "Reclaim your beauty sleep.",
+        "title_accent": "Wake up glowing.",
+        "lead": "Sleep 6 hours, wake up like 8. A melatonin-free sleep supplement with Imperial Lingzhi™ for deeper rest and a morning glow.",
+        "button_label": "Shop Daily Beauty Sleep™",
+        "button_link": "",
+        "note": "From S$3.10 a night · 2 capsules before bed",
+        "feats_mobile_only": false
+      }
     },
     "promises": {
       "type": "yn-marquee",
-      "settings": {
-        "label": "Our promises",
-        "bg": "cream",
-        "dot": "#9A7B5C",
-        "speed": 40
-      },
       "blocks": {
         "b1": {
           "type": "item",
@@ -237,33 +233,33 @@
         "b5",
         "b6",
         "b7"
-      ]
+      ],
+      "settings": {
+        "label": "Our promises",
+        "bg": "cream",
+        "dot": "#9a7b5c",
+        "speed": 40
+      }
     },
     "results": {
       "type": "yn-stories",
-      "settings": {
-        "heading": "Real results in weeks.",
-        "accent": "Refreshed mornings.",
-        "text": "Real stories from women who made our beauty sleep supplement part of their nightly ritual.",
-        "layout": "grid",
-        "verified_label": "Verified customer",
-        "note": "Individual results may vary.",
-        "bg": "white",
-        "pt": "full",
-        "pb": "half"
-      },
       "blocks": {
         "b1": {
           "type": "story",
           "settings": {
             "fallback": "yn-tst-ba.webp",
             "alt": "Shi Hui on day 1 and after 3 weeks",
+            "before_fallback": "",
+            "before_alt": "",
+            "before_label": "Before",
+            "after_label": "After",
+            "dark": false,
             "tag": "After 3 weeks",
+            "rating": 5,
             "title": "“Woke up with a glow”",
             "quote": "I was sooo happy to see my face looking radiant in the mirror. Not only is my face happy, my mind feels rested!",
             "name": "Shi Hui",
-            "verified": true,
-            "rating": 5
+            "verified": true
           }
         },
         "b2": {
@@ -271,13 +267,17 @@
           "settings": {
             "fallback": "yn-jiahui-sleepscore.webp",
             "alt": "Jia Hui’s sleep score rising from 76 to 93",
-            "tag": "Sleep score 76 → 93",
+            "before_fallback": "",
+            "before_alt": "",
+            "before_label": "Before",
+            "after_label": "After",
             "dark": true,
+            "tag": "Sleep score 76 → 93",
+            "rating": 5,
             "title": "“Sleep quality improved”",
             "quote": "On the first night, I found myself falling asleep with ease naturally after taking YUNA sleep before going to bed.",
             "name": "Jia Hui",
-            "verified": true,
-            "rating": 5
+            "verified": true
           }
         },
         "b3": {
@@ -285,12 +285,17 @@
           "settings": {
             "fallback": "yn-tst-hold.webp",
             "alt": "Jeslyn with her jar of YUNA",
+            "before_fallback": "",
+            "before_alt": "",
+            "before_label": "Before",
+            "after_label": "After",
+            "dark": false,
             "tag": "Light sleeper",
+            "rating": 5,
             "title": "“Lesser disruptive nights”",
             "quote": "I’m a light sleeper so I naturally toss around a lot at night. My hubby shared I move around lesser when I sleep now.",
             "name": "Jeslyn",
-            "verified": true,
-            "rating": 5
+            "verified": true
           }
         }
       },
@@ -298,24 +303,24 @@
         "b1",
         "b2",
         "b3"
-      ]
+      ],
+      "settings": {
+        "heading": "Real results in weeks.",
+        "accent": "Refreshed mornings.",
+        "accent_newline": false,
+        "text": "Real stories from women who made our beauty sleep supplement part of their nightly ritual.",
+        "layout": "grid",
+        "verified_label": "Verified customer",
+        "note": "Individual results may vary.",
+        "button_label": "",
+        "button_link": "",
+        "bg": "white",
+        "pt": "full",
+        "pb": "half"
+      }
     },
     "stats": {
       "type": "yn-stats",
-      "settings": {
-        "show_award": true,
-        "award_l1": "Award-winning",
-        "award_l2": "Formulation",
-        "heading": "Feel the beauty sleep difference,",
-        "accent": "naturally.",
-        "text": "A natural, melatonin-free sleep aid. Here’s what YUNA customers noticed after making Daily Beauty Sleep™ their nightly ritual.*",
-        "note": "*Self-reported results from YUNA customers. Individual results may vary.",
-        "number_color": "#3A5BA0",
-        "button_label": "Shop Daily Beauty Sleep™",
-        "bg": "cream",
-        "pt": "half",
-        "pb": "half"
-      },
       "blocks": {
         "b1": {
           "type": "stat",
@@ -359,21 +364,28 @@
         "b2",
         "b3",
         "b4"
-      ]
+      ],
+      "settings": {
+        "show_award": true,
+        "award_l1": "Award-winning",
+        "award_l2": "Formulation",
+        "heading": "Feel the beauty sleep difference,",
+        "accent": "naturally.",
+        "text": "A natural, melatonin-free sleep aid. Here’s what YUNA customers noticed after making Daily Beauty Sleep™ their nightly ritual.*",
+        "note": "*Self-reported results from YUNA customers. Individual results may vary.",
+        "button_label": "Shop Daily Beauty Sleep™",
+        "button_link": "",
+        "ring_color": "#3a5ba0",
+        "track_color": "#eae9e9",
+        "ring_width": 7,
+        "number_color": "#3a5ba0",
+        "bg": "cream",
+        "pt": "half",
+        "pb": "half"
+      }
     },
     "loved": {
       "type": "yn-ugc-wall",
-      "settings": {
-        "heading": "Loved by",
-        "accent": "Singaporeans.",
-        "rating": "4.9",
-        "rating_text": "10,000+ nightly rituals",
-        "button_label": "",
-        "speed": 40,
-        "bg": "white",
-        "pt": "half",
-        "pb": "half"
-      },
       "blocks": {
         "b1": {
           "type": "photo",
@@ -507,10 +519,58 @@
         "b8",
         "b9",
         "b10"
-      ]
+      ],
+      "settings": {
+        "heading": "Loved by",
+        "accent": "Singaporeans.",
+        "rating": "4.9",
+        "rating_text": "10,000+ nightly rituals",
+        "button_label": "",
+        "button_link": "",
+        "speed": 40,
+        "bg": "white",
+        "pt": "half",
+        "pb": "half"
+      }
     },
     "problem": {
       "type": "yn-split-rows",
+      "blocks": {
+        "b1": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/prob-glow.webp",
+            "fallback": "yn-prob-glow.webp",
+            "alt": "A woman checking her tired, dull skin in the bathroom mirror",
+            "number": "01",
+            "label": "Skin that looks tired",
+            "title": "Your skincare isn’t the problem.",
+            "text": "<p>You’ve layered the toner, the essence and the cream, yet your face still looks puffy and lacklustre when you catch it in the lift mirror.</p><p>Restless nights show up on your face first. Better rest gives your skin the quiet hours it needs to look fresh again.</p>",
+            "note": "<p>YUNA supports deeper rest with Imperial Lingzhi™ and seven botanicals, so your skin gets the full night it needs.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "b2": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/prob-hours.webp",
+            "fallback": "yn-prob-hours.webp",
+            "alt": "A woman sitting on her bed in the morning, still tired after a restless night",
+            "number": "02",
+            "label": "Restless nights",
+            "title": "In bed early, still waking up drained.",
+            "text": "<p>Lights out by eleven, yet you toss and turn, wake at 3am and drag yourself up when the alarm rings.</p><p>It’s not about more time in bed. It’s about quieter, more settled sleep that carries you through to morning.</p>",
+            "note": "<p>YUNA helps you fall asleep, stay asleep and wake up refreshed. Melatonin-free, so there’s no morning grogginess.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2"
+      ],
       "settings": {
         "heading": "Great skin starts",
         "accent": "with better rest.",
@@ -520,51 +580,10 @@
         "bg": "white",
         "pt": "half",
         "pb": "half"
-      },
-      "blocks": {
-        "b1": {
-          "type": "row",
-          "settings": {
-            "fallback": "yn-prob-glow.webp", "image": "shopify://shop_images/prob-glow.webp",
-            "alt": "A woman checking her tired, dull skin in the bathroom mirror",
-            "number": "01",
-            "label": "Skin that looks tired",
-            "title": "Your skincare isn’t the problem.",
-            "text": "<p>You’ve layered the toner, the essence and the cream, yet your face still looks puffy and lacklustre when you catch it in the lift mirror.</p><p>Restless nights show up on your face first. Better rest gives your skin the quiet hours it needs to look fresh again.</p>",
-            "note": "<p>YUNA supports deeper rest with Imperial Lingzhi™ and seven botanicals, so your skin gets the full night it needs.</p>"
-          }
-        },
-        "b2": {
-          "type": "row",
-          "settings": {
-            "fallback": "yn-prob-hours.webp", "image": "shopify://shop_images/prob-hours.webp",
-            "alt": "A woman sitting on her bed in the morning, still tired after a restless night",
-            "number": "02",
-            "label": "Restless nights",
-            "title": "In bed early, still waking up drained.",
-            "text": "<p>Lights out by eleven, yet you toss and turn, wake at 3am and drag yourself up when the alarm rings.</p><p>It’s not about more time in bed. It’s about quieter, more settled sleep that carries you through to morning.</p>",
-            "note": "<p>YUNA helps you fall asleep, stay asleep and wake up refreshed. Melatonin-free, so there’s no morning grogginess.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "b1",
-        "b2"
-      ]
+      }
     },
     "ingredients": {
       "type": "yn-ingredients",
-      "settings": {
-        "heading": "8 premium ingredients.",
-        "accent": "One nightly ritual.",
-        "text": "From lingzhi and jujube seed to L-theanine and ashwagandha: eight natural ingredients in one herbal sleep aid.",
-        "style": "photo",
-        "button_label": "Explore the ingredients",
-        "button_link": "/pages/science",
-        "bg": "white",
-        "pt": "half",
-        "pb": "half"
-      },
       "blocks": {
         "b1": {
           "type": "ingredient",
@@ -657,26 +676,21 @@
         "b7",
         "b8"
       ],
-      "disabled": true
+      "disabled": true,
+      "settings": {
+        "heading": "8 premium ingredients.",
+        "accent": "One nightly ritual.",
+        "text": "From lingzhi and jujube seed to L-theanine and ashwagandha: eight natural ingredients in one herbal sleep aid.",
+        "style": "photo",
+        "button_label": "Explore the ingredients",
+        "button_link": "/pages/science",
+        "bg": "white",
+        "pt": "half",
+        "pb": "half"
+      }
     },
     "rooted": {
       "type": "yn-image-text",
-      "settings": {
-        "fallback": "yn-lingzhi-mountain.webp", "image": "shopify://shop_images/lingzhi-mountain-v2.webp",
-        "alt": "Wild lingzhi growing high in the misty Wuyi Mountains",
-        "ratio": "4/3",
-        "image_side": "left",
-        "width": "narrow",
-        "mobile_image_first": true,
-        "heading": "Rooted in the mountains. Made for your skin.",
-        "accent": "",
-        "heading_size": "s",
-        "heading_weight": "yn-h--bold",
-        "text_size": "base",
-        "bg": "cream",
-        "pt": "half",
-        "pb": "full"
-      },
       "blocks": {
         "b1": {
           "type": "text",
@@ -721,26 +735,27 @@
         "b3",
         "b4",
         "b5"
-      ]
-    },
-    "guarantee": {
-      "type": "yn-image-text",
+      ],
       "settings": {
-        "fallback": "yn-yn-tribe2.webp", "image": "shopify://shop_images/yn-tribe2-v2.webp",
-        "alt": "Friends from the YUNA beauty sleep club laughing together",
+        "image": "shopify://shop_images/lingzhi-farm_a441344f-5276-4537-b716-9c08c01efdd8.webp",
+        "fallback": "yn-lingzhi-mountain.webp",
+        "alt": "Wild lingzhi growing high in the misty Wuyi Mountains",
         "ratio": "4/3",
-        "image_side": "right",
+        "image_side": "left",
         "width": "narrow",
-        "mobile_image_first": false,
-        "heading": "Try 90 nights,",
-        "accent": "risk-free.",
+        "mobile_image_first": true,
+        "heading": "Rooted in the mountains. Made for your skin.",
+        "accent": "",
         "heading_size": "s",
         "heading_weight": "yn-h--bold",
         "text_size": "base",
-        "bg": "white",
+        "bg": "cream",
         "pt": "half",
         "pb": "full"
-      },
+      }
+    },
+    "guarantee": {
+      "type": "yn-image-text",
       "blocks": {
         "b1": {
           "type": "text",
@@ -761,7 +776,24 @@
       "block_order": [
         "b1",
         "b2"
-      ]
+      ],
+      "settings": {
+        "image": "shopify://shop_images/yn-tribe2-v2.webp",
+        "fallback": "yn-yn-tribe2.webp",
+        "alt": "Friends from the YUNA beauty sleep club laughing together",
+        "ratio": "4/3",
+        "image_side": "right",
+        "width": "narrow",
+        "mobile_image_first": false,
+        "heading": "Try 90 nights,",
+        "accent": "risk-free.",
+        "heading_size": "s",
+        "heading_weight": "yn-h--bold",
+        "text_size": "base",
+        "bg": "white",
+        "pt": "half",
+        "pb": "full"
+      }
     }
   },
   "order": [
