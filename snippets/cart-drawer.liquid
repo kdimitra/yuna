@@ -1066,7 +1066,7 @@
                 {% render 'delivery-date', block: block %}
               {% endif %}
             {% when 'cart_customer_review' %}
-              {% render 'customer-review-card', block: block %}
+              {% unless block.settings.yn_show_review == false %}{% render 'customer-review-card', block: block %}{% endunless %}
             {% when 'cart_items' %}
               <cart-drawer-items
                 {% if cart == empty %}
@@ -1268,7 +1268,7 @@
                                       {%- endif -%}
                                     </div>
 
-                                    {%- if item.product.handle == 'daily-beauty-sleep' -%}{%- assign yq = item.quantity -%}<p class="yn-ci__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 12.6V4.5C3 3.7 3.7 3 4.5 3h8.1c.4 0 .8.2 1.1.4l7.9 7.9c.6.6.6 1.5 0 2.1l-8.1 8.1c-.6.6-1.5.6-2.1 0l-7.9-7.9c-.3-.3-.5-.7-.5-1.1zM7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>{{ yq | times: 30 }} Night Supply</p>{%- if yq < 6 -%}{%- if yq < 3 -%}{%- assign yn_need = 3 | minus: yq -%}{%- assign yn_off = 10200 -%}{%- assign yn_to = 3 -%}{%- else -%}{%- assign yn_need = 6 | minus: yq -%}{%- assign yn_off = 21600 -%}{%- assign yn_to = 6 -%}{%- endif -%}<button type="button" class="yn-ci__pill" onclick="var i=this.closest('.cart-item').querySelector('input.quantity__input');if(i){this.disabled=true;i.value={{ yn_to }};i.dispatchEvent(new Event('change',{bubbles:true}))}">Add {{ yn_need }} more to get {{ yn_off | money }} off</button>{%- endif -%}{%- endif -%}
+                                    {%- if item.product.handle == 'daily-beauty-sleep' -%}{%- assign yq = item.quantity -%}<p class="yn-ci__tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 12.6V4.5C3 3.7 3.7 3 4.5 3h8.1c.4 0 .8.2 1.1.4l7.9 7.9c.6.6.6 1.5 0 2.1l-8.1 8.1c-.6.6-1.5.6-2.1 0l-7.9-7.9c-.3-.3-.5-.7-.5-1.1zM7.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>{{ yq | times: 30 }} Night Supply</p>{%- endif -%}
 
                                     {%- if item.product.has_only_default_variant == false or item.properties != blank -%}
                                       {% assign has_props = true %}
@@ -1359,7 +1359,7 @@
                                 </div>
 
                                 <div class='cart-drawer-item__quantity-and-prices{% if block.settings.prices_position == 'left' %} cart-drawer-item__quantity-and-prices--reverse{% endif %}{% if has_props != false %} cart-drawer-item__quantity-and-prices--has-props{% endif %}'>
-                                  <div class="cart-item__quantity">
+                                  <div class="cart-item__quantity"{% if block.settings.yn_show_qty == false %} style="display:none"{% endif %}>
                                     <div class="cart-item__quantity-wrapper">
                                       <quantity-input
                                         class="quantity cart-quantity{% if block.settings.quantity_round_btns %} cart-quantity--round-btns{% endif %}{% if block.settings.quantity_outline_btns %} cart-quantity--outline-btns{% endif %}"
@@ -3699,7 +3699,8 @@
                     </p>
                   {% endif %}
                 </div>
-                {%- if block.settings.display_discounts and cart.cart_level_discount_applications.size > 0 -%}
+                {%- unless block.settings.yn_show_discounts == false -%}<div class="yn-disc" data-yn-disc>{%- if cart.total_discount > 0 -%}<p class="yn-disc__row"><span>Discounts</span><b>-{{ cart.total_discount | money }}</b></p><div class="yn-disc__tags">{%- for da in cart.discount_applications -%}{%- if da.type == 'discount_code' -%}<button type="button" class="yn-disc__tag" data-yn-code="{{ da.title | escape }}" aria-label="Remove discount code {{ da.title | escape }}">{{ da.title }} &times;</button>{%- else -%}<span class="yn-disc__tag">{{ da.title }}</span>{%- endif -%}{%- endfor -%}</div>{%- endif -%}<form class="yn-disc__form" data-yn-disc-form novalidate><input type="text" name="yn-code" placeholder="Discount code" autocomplete="off" aria-label="Discount code"><button type="submit">Apply</button></form><p class="yn-disc__msg" data-yn-disc-msg role="status"></p></div>{%- endunless -%}
+{%- if block.settings.display_discounts and cart.cart_level_discount_applications.size > 0 -%}
                   <div class="cart-drawer__discounts cart-drawer__footer__discounts list-unstyled" style='--alignment:{{ block.settings.discounts_alignment }};' role="list" aria-label="{{ 'customer.order.discount' | t }}">
                     <span class='cart-drawer__discounts__label'>{{ block.settings.discounts_label }}</span>
                     {%- for discount in cart.cart_level_discount_applications -%}
