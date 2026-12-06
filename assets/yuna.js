@@ -600,3 +600,34 @@
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', start); else start();
   doc.addEventListener('shopify:section:load', function (e) { initParallax(e.target); });
 })();
+
+/* Cart drawer discount codes (client review 7, 6 Dec 2026) */
+(function () {
+  var doc = document;
+  function codes() { var a = []; doc.querySelectorAll('cart-drawer [data-yn-code]').forEach(function (b) { a.push(b.getAttribute('data-yn-code')); }); return a; }
+  function msg(t) { setTimeout(function () { var m = doc.querySelector('cart-drawer [data-yn-disc-msg]'); if (m) m.textContent = t || ''; }, 500); }
+  function send(list) {
+    var root = (window.Shopify && Shopify.routes && Shopify.routes.root) || '/';
+    return fetch(root + 'cart/update.js', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ discount: list.join(','), sections: 'cart-drawer,cart-icon-bubble', sections_url: location.pathname }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { var cd = doc.querySelector('cart-drawer'); if (cd && cd.renderContents && j.sections) cd.renderContents(j); return j; });
+  }
+  doc.addEventListener('submit', function (e) {
+    var f = e.target.closest && e.target.closest('[data-yn-disc-form]'); if (!f) return;
+    e.preventDefault();
+    var i = f.querySelector('input'), v = (i.value || '').trim(), b = f.querySelector('button');
+    if (!v) { i.focus(); return; }
+    b.disabled = true;
+    var list = codes(), low = list.map(function (x) { return x.toLowerCase(); });
+    if (low.indexOf(v.toLowerCase()) < 0) list.push(v);
+    send(list).then(function (j) {
+      var c = (j.discount_codes || []).filter(function (x) { return x.code.toLowerCase() === v.toLowerCase(); })[0];
+      if (!c || !c.applicable) send(list.filter(function (x) { return x !== v; })).then(function () { msg('This code can’t be applied to the items in your cart.'); });
+    }).catch(function () { b.disabled = false; msg('Something went wrong. Please try again.'); });
+  });
+  doc.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('cart-drawer [data-yn-code]'); if (!t) return;
+    var c = t.getAttribute('data-yn-code'); t.disabled = true;
+    send(codes().filter(function (x) { return x !== c; }));
+  });
+})();
