@@ -628,7 +628,7 @@
         ],
         "settings": {
           "test_mode": false,
-          "heading_text": "Your cart [count]",
+          "heading_text": "Cart ([count])",
           "heading_alignment": "flex-start",
           "heading_text_color": "#203040",
           "cart_badge_bg_color": "#ffffff",
