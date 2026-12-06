@@ -312,7 +312,7 @@
   {%- if section.settings.sticky_atc -%}
     <div class="yn-sticky" data-yn-sticky aria-hidden="true">
       {%- if product.featured_image -%}{{ product.featured_image | image_url: width: 120 | image_tag: alt: '', loading: 'lazy' }}{%- endif -%}
-      <div class="yn-sticky__t"><b>{{ product.title }}</b><span data-yn-sticky-label>{{ current_variant.price | money_without_trailing_zeros | replace: 'S$', '$' | replace: '$', 'S$' }}</span></div>
+      <div class="yn-sticky__t"><b>{{ product.title }}</b>{%- assign ys_cnt = '' -%}{%- for b in section.blocks -%}{%- if b.type == 'rating' -%}{%- assign ys_cnt = b.settings.manual_count -%}{%- if b.settings.use_live and product.metafields.reviews.rating_count.value != blank -%}{%- assign ys_cnt = product.metafields.reviews.rating_count.value -%}{%- endif -%}{%- endif -%}{%- endfor -%}{%- assign ys_n = ys_cnt | plus: 0 -%}<span class="yn-sticky__rev">{%- render 'yn-stars' -%}{%- if ys_cnt != blank -%}<em>{{ ys_cnt }} {% if ys_n == 1 %}review{% else %}reviews{% endif %}</em>{%- endif -%}</span></div>
       <button type="button" class="yn-btn yn-btn--solid yn-btn--atc yn-btn--sm" data-yn-sticky-buy{% unless current_variant.available %} disabled{% endunless %}>{{ section.settings.sticky_label }}</button>
     </div>
   {%- endif -%}
