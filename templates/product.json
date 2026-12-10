@@ -18,9 +18,9 @@
             "use_live": true,
             "hide_empty": false,
             "manual_rating": "4.9",
-            "manual_count": "267",
+            "manual_count": "263",
             "count_text": "from [count] reviews",
-            "extra": "10,000+ nightly rituals",
+            "extra": "10,000+ servings",
             "anchor": "reviews"
           }
         },
@@ -32,6 +32,7 @@
         },
         "price": {
           "type": "price",
+          "disabled": true,
           "settings": {
             "save_text": "Save [percent]%",
             "show_per_night": true,
