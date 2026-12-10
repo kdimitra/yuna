@@ -1045,7 +1045,7 @@
         "tab_label": "Reviews",
         "sort_label": "Sort reviews",
         "sort_recent": "Most recent",
-        "sort_photos": "With photos",
+        "sort_photos": "",
         "sort_high": "Highest rating",
         "sort_low": "Lowest rating",
         "empty_photos": "No reviews with photos yet.",
