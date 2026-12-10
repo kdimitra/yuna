@@ -322,80 +322,6 @@
       "cart-drawer": {
         "type": "cart-drawer",
         "blocks": {
-          "yn_upgrade": {
-            "type": "custom_html",
-            "settings": {
-              "position": "body",
-              "html_content": "<!-- yn-upgrade -->",
-              "margin_top": 16,
-              "margin_bottom": 4,
-              "padding_horizontal": 0
-            }
-          },
-          "yn_review": {
-            "type": "cart_customer_review",
-            "settings": {
-              "customer_name": "Jaslyn",
-              "review_text": "Two capsules before bed is now part of my night routine. I fall asleep more easily and wake up feeling fresher, even after a short night.",
-              "star_count": 5,
-              "show_verified_badge": true,
-              "card_background": "#FEF8F1",
-              "card_gradient_enabled": false,
-              "card_padding_vertical": 14,
-              "card_padding_horizontal": 16,
-              "card_padding_vertical_mobile": 12,
-              "card_padding_horizontal_mobile": 14,
-              "card_border_radius": 14,
-              "card_border_width": 0,
-              "card_border_style": "solid",
-              "card_border_color": "#ECE6DD",
-              "card_shadow": "none",
-              "card_max_width": 100,
-              "name_size": 14,
-              "name_size_mobile": 14,
-              "name_weight": "600",
-              "name_color": "#161B30",
-              "badge_icon_color": "#203040",
-              "star_size": 14,
-              "star_size_mobile": 14,
-              "star_color": "#F2B33D",
-              "star_gap": 1,
-              "star_gap_mobile": 1,
-              "review_size": 13,
-              "review_size_mobile": 13,
-              "review_weight": "400",
-              "review_color": "#4a5468",
-              "review_line_height": 1.5,
-              "margin_top": 12,
-              "margin_bottom": 16
-            }
-          },
-          "yn_guarantee": {
-            "type": "guarantee_badge",
-            "settings": {
-              "position": "footer",
-              "badge_text": "Secure checkout · 90-night risk-free guarantee",
-              "icon_type": "shield",
-              "font_size": 13,
-              "font_weight": "500",
-              "text_color": "#4a5468",
-              "icon_color": "#203040",
-              "icon_size": 16,
-              "alignment": "center",
-              "margin_top": 9,
-              "margin_bottom": 6
-            }
-          },
-          "yn_pay": {
-            "type": "payment_badges",
-            "settings": {
-              "enabled_payment_types": "",
-              "badge_height": 22,
-              "badge_gap": 4,
-              "margin_top": 0,
-              "margin_bottom": 8
-            }
-          },
           "926ea95f-fd8a-43e7-b215-de4f6cbc19f9": {
             "type": "checkpoints_bar",
             "settings": {
@@ -433,8 +359,8 @@
               "goal_2_icon_filled": false,
               "goal_2_free_gift": "",
               "enable_goal_3": true,
-              "goal_3_label": "Save 26%",
-              "goal_3_text": "save 26%",
+              "goal_3_label": "Save 33%",
+              "goal_3_text": "save 33%",
               "goal_3_amount": 3,
               "goal_3_icon": "percent",
               "goal_3_icon_filled": false,
@@ -446,6 +372,7 @@
           "097b7b4f-c0b8-4073-a06b-e6d49a5aad20": {
             "type": "cart_items",
             "settings": {
+              "yn_show_qty": false,
               "image_size_desktop": 90,
               "image_size_mobile": 60,
               "image_link": false,
@@ -552,9 +479,59 @@
               "subscription_upgrade_toggle_inactive_color": "#cccccc"
             }
           },
+          "yn_review": {
+            "type": "cart_customer_review",
+            "settings": {
+              "yn_show_review": true,
+              "customer_name": "Jaslyn",
+              "review_text": "Two capsules before bed is now part of my night routine. I fall asleep more easily and wake up feeling fresher, even after a short night.",
+              "star_count": 5,
+              "show_verified_badge": true,
+              "card_background": "#fef8f1",
+              "card_gradient_enabled": false,
+              "card_gradient": "linear-gradient(135deg, rgba(255, 255, 255, 1), rgba(248, 250, 252, 1) 100%)",
+              "card_padding_vertical": 14,
+              "card_padding_horizontal": 16,
+              "card_padding_vertical_mobile": 12,
+              "card_padding_horizontal_mobile": 14,
+              "card_border_radius": 14,
+              "card_border_width": 0,
+              "card_border_style": "solid",
+              "card_border_color": "#ece6dd",
+              "card_shadow": "none",
+              "card_max_width": 100,
+              "name_size": 14,
+              "name_size_mobile": 14,
+              "name_weight": "600",
+              "name_color": "#161b30",
+              "badge_size": 20,
+              "badge_size_mobile": 18,
+              "badge_background": "rgba(0,0,0,0)",
+              "badge_icon_size": 20,
+              "badge_icon_size_mobile": 18,
+              "badge_icon_color": "#203040",
+              "star_size": 14,
+              "star_size_mobile": 14,
+              "star_color": "#f2b33d",
+              "star_gap": 1,
+              "star_gap_mobile": 1,
+              "review_size": 13,
+              "review_size_mobile": 13,
+              "review_weight": "400",
+              "review_color": "#4a5468",
+              "review_line_height": 1.5,
+              "header_gap": 8,
+              "header_gap_mobile": 4,
+              "header_review_gap": 8,
+              "header_review_gap_mobile": 6,
+              "margin_top": 12,
+              "margin_bottom": 16
+            }
+          },
           "4f3e2a5f-006d-40ed-8370-49b15e0e427d": {
             "type": "subtotals",
             "settings": {
+              "yn_show_discounts": true,
               "display_subtotal": true,
               "subtotal_left_text": "Subtotal",
               "subtotal_right_text": "<strong>[subtotal]</strong>",
@@ -611,6 +588,33 @@
               "button_icon_margin_bottom": 0,
               "margin_top": 15,
               "margin_bottom": 21
+            }
+          },
+          "yn_guarantee": {
+            "type": "guarantee_badge",
+            "settings": {
+              "position": "footer",
+              "badge_text": "Secure checkout · 90-night risk-free guarantee",
+              "icon_type": "shield",
+              "custom_svg": "",
+              "font_size": 13,
+              "font_weight": "500",
+              "text_color": "#4a5468",
+              "icon_color": "#203040",
+              "icon_size": 16,
+              "alignment": "center",
+              "margin_top": 9,
+              "margin_bottom": 6
+            }
+          },
+          "yn_pay": {
+            "type": "payment_badges",
+            "settings": {
+              "enabled_payment_types": "",
+              "badge_height": 22,
+              "badge_gap": 4,
+              "margin_top": 0,
+              "margin_bottom": 8
             }
           }
         },
