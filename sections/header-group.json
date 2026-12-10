@@ -17,32 +17,14 @@
         "b1": {
           "type": "message",
           "settings": {
-            "text": "Year End Sale · 25% OFF sets · Free delivery",
+            "text": "Get extra 12% OFF with code \"xmas12\"",
             "link": "",
             "highlight": true
-          }
-        },
-        "b2": {
-          "type": "message",
-          "settings": {
-            "text": "90 Nights Risk-Free · Melatonin-free",
-            "link": "",
-            "highlight": false
-          }
-        },
-        "b3": {
-          "type": "message",
-          "settings": {
-            "text": "Singapore Formulated · Award-winning Formulation",
-            "link": "",
-            "highlight": false
           }
         }
       },
       "block_order": [
-        "b1",
-        "b2",
-        "b3"
+        "b1"
       ],
       "settings": {
         "bg": "#161b30",
@@ -89,7 +71,9 @@
         "layout": "menu-left",
         "show_search": false,
         "show_account": false,
-        "bg": "#FFFFFF",
+        "bg": "#ffffff",
+        "show_line": true,
+        "line_color": "#efeae3",
         "sticky": true,
         "floating": true,
         "mobile_menu": "main-menu-1",
